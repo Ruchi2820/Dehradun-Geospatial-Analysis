@@ -1,0 +1,3914 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-24T16:04:07Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/260340744",
+      "properties": {
+        "@id": "way/260340744",
+        "building": "yes",
+        "name": "Glitz Mall",
+        "shop": "mall",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9995677,
+          30.2882525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/331990053",
+      "properties": {
+        "@id": "way/331990053",
+        "amenity": "marketplace",
+        "name": "Local Vegetable Market",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0523261,
+          30.2991095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/333100757",
+      "properties": {
+        "@id": "way/333100757",
+        "addr:city": "Dehradun",
+        "addr:housenumber": "Dilaram Bazar",
+        "addr:street": "Rajpur-Mussoorie Road",
+        "building": "yes",
+        "name": "Vishal Mega Mart",
+        "shop": "department_store",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0567956,
+          30.3367404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/333101099",
+      "properties": {
+        "@id": "way/333101099",
+        "building": "yes",
+        "shop": "department_store",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0530438,
+          30.3353139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/377632894",
+      "properties": {
+        "@id": "way/377632894",
+        "amenity": "marketplace",
+        "building": "yes",
+        "name": "Motorbike market",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.29584,
+          30.1033103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/481204222",
+      "properties": {
+        "@id": "way/481204222",
+        "addr:city": "dehradun",
+        "addr:postcode": "248002",
+        "amenity": "marketplace",
+        "area": "yes",
+        "name": "JHANDA MOHALLA",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0311481,
+          30.317864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/481204380",
+      "properties": {
+        "@id": "way/481204380",
+        "addr:city": "dehradun",
+        "addr:postcode": "248002",
+        "amenity": "marketplace",
+        "name": "Ram Leela Bazar",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0334406,
+          30.3192208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/542366263",
+      "properties": {
+        "@id": "way/542366263",
+        "building": "yes",
+        "shop": "mall",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0426671,
+          30.3263024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/603715335",
+      "properties": {
+        "@id": "node/603715335",
+        "addr:city": "Dehradun",
+        "name": "English Book Depot",
+        "operator": "EBD",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0448347,
+          30.3271541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/624085103",
+      "properties": {
+        "@id": "way/624085103",
+        "addr:city": "Dehradun",
+        "addr:housenumber": "No.103",
+        "addr:postcode": "248001",
+        "addr:street": "Rajpur-Mussoorie Road",
+        "building": "yes",
+        "name": "Parsvnath Eleganza Mall,",
+        "shop": "mall",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0602759,
+          30.342835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/624087705",
+      "properties": {
+        "@id": "way/624087705",
+        "building": "retail",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0685327,
+          30.3499604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/625327201",
+      "properties": {
+        "@id": "way/625327201",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248006",
+        "addr:street": "Jakhan, Rajpur Road",
+        "building": "yes",
+        "name": "Pacific Mall",
+        "shop": "mall",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0704091,
+          30.3663456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/675650439",
+      "properties": {
+        "@id": "way/675650439",
+        "building": "retail",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.069508,
+          30.3645191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/897844117",
+      "properties": {
+        "@id": "way/897844117",
+        "building": "yes",
+        "name": "Tuck Shop",
+        "shop": "supermarket",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0307346,
+          30.3351862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1154415141",
+      "properties": {
+        "@id": "way/1154415141",
+        "building": "yes",
+        "shop": "mall",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0539433,
+          30.332822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1165180547",
+      "properties": {
+        "@id": "way/1165180547",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "Near Fly Over, Behind BSNL Tower, Miyawala, Dehradun, Uttarakhand",
+        "building": "retail",
+        "building:levels": "1",
+        "description": "At Finchant we provides top-quality self drive cars in dehradun and car rental services in dehradun to our customers. With a strong focus on customer satisfaction and personalized attention Finchant is the only reliable one.",
+        "height": "12",
+        "name": "Finchant - Self Drive Cars In Dehradun | Car Rental In Dehradun | Taxi Service In Dehradun",
+        "smoking": "no",
+        "website": "https://www.finchant.com",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0865172,
+          30.2631759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225011704",
+      "properties": {
+        "@id": "way/1225011704",
+        "building": "yes",
+        "shop": "motorcycle_repair",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9984487,
+          30.2740205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1356602396",
+      "properties": {
+        "@id": "way/1356602396",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "building": "commercial",
+        "name": "Guleria general store",
+        "operator": "Mr. Guleria",
+        "payment:cash": "yes",
+        "payment:upi": "yes",
+        "shop": "convenience",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7654422,
+          30.4615719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360407074",
+      "properties": {
+        "@id": "way/1360407074",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "building": "yes",
+        "name": "teen gift gallery",
+        "shop": "gift",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7709545,
+          30.4637812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360413959",
+      "properties": {
+        "@id": "way/1360413959",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "building": "yes",
+        "name": "zorko",
+        "shop": "musical_instrument",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7747827,
+          30.4659834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360609509",
+      "properties": {
+        "@id": "way/1360609509",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "City palace , by pass road , vikasnagar",
+        "building": "yes",
+        "shop": "electrical",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7655689,
+          30.4616372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360609908",
+      "properties": {
+        "@id": "way/1360609908",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "building": "yes",
+        "shop": "hairdresser",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7655354,
+          30.4621309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360616453",
+      "properties": {
+        "@id": "way/1360616453",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "by pass road",
+        "building": "yes",
+        "name": "clothes store",
+        "shop": "clothes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7682947,
+          30.4625062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360616993",
+      "properties": {
+        "@id": "way/1360616993",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "building": "yes",
+        "name": "rana general store",
+        "shop": "general",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7681263,
+          30.4624277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360617104",
+      "properties": {
+        "@id": "way/1360617104",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "building": "yes",
+        "name": "rana electrical",
+        "shop": "electrical",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7681541,
+          30.462443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360618035",
+      "properties": {
+        "@id": "way/1360618035",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "building": "yes",
+        "shop": "agrarian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7673324,
+          30.4619715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360618812",
+      "properties": {
+        "@id": "way/1360618812",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "building": "yes",
+        "name": "good morning general store",
+        "shop": "general",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7665057,
+          30.4619859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360619523",
+      "properties": {
+        "@id": "way/1360619523",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "by pass road",
+        "building": "yes",
+        "name": "ground",
+        "shop": "general",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7658615,
+          30.4617286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360619614",
+      "properties": {
+        "@id": "way/1360619614",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "by pass road",
+        "building": "yes",
+        "shop": "gift",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7658309,
+          30.4617156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360620384",
+      "properties": {
+        "@id": "way/1360620384",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "building": "yes",
+        "shop": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7659337,
+          30.4616441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360621641",
+      "properties": {
+        "@id": "way/1360621641",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "By pass road",
+        "amenity": "marketplace",
+        "name": "sabzi mandi",
+        "operator": "Agricultural Produce Market Committee",
+        "operator:wikidata": "Q4693970",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.767146,
+          30.4634313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360624490",
+      "properties": {
+        "@id": "way/1360624490",
+        "addr:city": "vikasnagar",
+        "addr:district": "dehradun",
+        "addr:postcode": "248198",
+        "addr:street": "by pass road",
+        "building": "yes",
+        "name": "giftology",
+        "shop": "gift",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7769835,
+          30.4672836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1436844164",
+      "properties": {
+        "@id": "way/1436844164",
+        "building": "shed",
+        "payment:cash": "yes",
+        "shop": "dairy",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0844749,
+          30.3439377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1436846852",
+      "properties": {
+        "@id": "way/1436846852",
+        "building": "yes",
+        "shop": "mall",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0480751,
+          30.3432644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1443674663",
+      "properties": {
+        "@id": "way/1443674663",
+        "air_conditioning": "yes",
+        "building": "mall",
+        "building:levels": "6",
+        "name": "Mall of Dehradun",
+        "opening_hours": "Mo-Su 11:00-00:00",
+        "shop": "mall",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.pacificmalls.in/mall-of-dehradun",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0821894,
+          30.2668747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1443681256",
+      "properties": {
+        "@id": "way/1443681256",
+        "building": "yes",
+        "name": "Capri Trade center",
+        "opening_hours": "Mo-Sa 10:00-21:00",
+        "shop": "computer",
+        "website": "https://www.capritradecenter.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0365953,
+          30.3264563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1475252294",
+      "properties": {
+        "@id": "way/1475252294",
+        "building": "yes",
+        "name": "Vikas Mall",
+        "shop": "mall",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0027522,
+          30.322125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1533131654",
+      "properties": {
+        "@id": "way/1533131654",
+        "building": "retail",
+        "building:colour": "white",
+        "building:levels": "4",
+        "name": "Meedo Complex",
+        "roof:shape": "flat",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0270598,
+          30.3170964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1538671669",
+      "properties": {
+        "@id": "node/1538671669",
+        "name": "Chaardukaan",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0952163,
+          30.4610526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1552536239",
+      "properties": {
+        "@id": "way/1552536239",
+        "building": "yes",
+        "shop": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0689029,
+          30.3045048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1571229977",
+      "properties": {
+        "@id": "way/1571229977",
+        "amenity": "marketplace",
+        "building": "retail",
+        "name": "Sabzi Mandi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0342559,
+          30.3194371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1705564192",
+      "properties": {
+        "@id": "node/1705564192",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0495951,
+          30.3154474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1705564194",
+      "properties": {
+        "@id": "node/1705564194",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0497668,
+          30.3156327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1705564196",
+      "properties": {
+        "@id": "node/1705564196",
+        "shop": "confectionery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0496756,
+          30.3154104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1705564199",
+      "properties": {
+        "@id": "node/1705564199",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0497614,
+          30.3153733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1705576127",
+      "properties": {
+        "@id": "node/1705576127",
+        "name": "Ellora's Melting moments",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0470095,
+          30.3299734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1705580051",
+      "properties": {
+        "@id": "node/1705580051",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0475137,
+          30.3305198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1705580054",
+      "properties": {
+        "@id": "node/1705580054",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0476425,
+          30.3306309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854136243",
+      "properties": {
+        "@id": "node/1854136243",
+        "shop": "alcohol"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.051454,
+          30.324865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2358235061",
+      "properties": {
+        "@id": "node/2358235061",
+        "name": "Mahindra Showroom",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0431049,
+          30.2887118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2387030316",
+      "properties": {
+        "@id": "node/2387030316",
+        "name": "Nanny's Bakery",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0538818,
+          30.3322252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2387031701",
+      "properties": {
+        "@id": "node/2387031701",
+        "amenity": "marketplace",
+        "name": "Cross Road Mall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.053847,
+          30.3327853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2387031794",
+      "properties": {
+        "@id": "node/2387031794",
+        "name": "Ajanta Bakery",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0199653,
+          30.3391283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2387032297",
+      "properties": {
+        "@id": "node/2387032297",
+        "name": "Standard Bakery",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0202335,
+          30.3389061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2387032535",
+      "properties": {
+        "@id": "node/2387032535",
+        "name": "Standard Bakery",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0204803,
+          30.3386931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2658110317",
+      "properties": {
+        "@id": "node/2658110317",
+        "amenity": "marketplace",
+        "name": "Tibetan Market"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0689467,
+          30.458852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2817872067",
+      "properties": {
+        "@id": "node/2817872067",
+        "name": "Firefox Bike Shop",
+        "shop": "motorcycle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.011719,
+          30.3283084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2976115744",
+      "properties": {
+        "@id": "node/2976115744",
+        "name": "Kaveri Departmental Store",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0457667,
+          30.3196972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3120297186",
+      "properties": {
+        "@id": "node/3120297186",
+        "motorcycle:rental": "yes",
+        "motorcycle:repair": "yes",
+        "shop": "motorcycle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0166775,
+          30.3227488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3166597617",
+      "properties": {
+        "@id": "node/3166597617",
+        "name": "baby room and dispensary",
+        "shop": "medical_supply"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.8835784,
+          30.3423392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3166612582",
+      "properties": {
+        "@id": "node/3166612582",
+        "name": "tuckshop",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.8826245,
+          30.3425228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3388985119",
+      "properties": {
+        "@id": "node/3388985119",
+        "name": "Parth Dairy",
+        "shop": "dairy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0599858,
+          30.290176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3388989557",
+      "properties": {
+        "@id": "node/3388989557",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0595459,
+          30.292668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3388990542",
+      "properties": {
+        "@id": "node/3388990542",
+        "name": "Ashiyana Confectionary and Bakery",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0609567,
+          30.2911047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3388993893",
+      "properties": {
+        "@id": "node/3388993893",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0605946,
+          30.2906253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3389006301",
+      "properties": {
+        "@id": "node/3389006301",
+        "name": "Amul",
+        "shop": "dairy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0594969,
+          30.2897736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3390928859",
+      "properties": {
+        "@id": "node/3390928859",
+        "name": "Ahuja Dairy",
+        "shop": "dairy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0528322,
+          30.2979615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3390930904",
+      "properties": {
+        "@id": "node/3390930904",
+        "name": "Chanchal Dairy and Sweets",
+        "shop": "dairy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0530506,
+          30.297839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3390936461",
+      "properties": {
+        "@id": "node/3390936461",
+        "shop": "optician"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0533413,
+          30.2981732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3390936566",
+      "properties": {
+        "@id": "node/3390936566",
+        "shop": "stationery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0537997,
+          30.2982486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3405973545",
+      "properties": {
+        "@id": "node/3405973545",
+        "name": "Rahul Dairy",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "shop": "dairy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0549905,
+          30.2997616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3810078051",
+      "properties": {
+        "@id": "node/3810078051",
+        "name": "Royal Enfield workshop",
+        "shop": "motorcycle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3029998,
+          30.1127756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3815423296",
+      "properties": {
+        "@id": "node/3815423296",
+        "amenity": "marketplace",
+        "name": "Fruit & veg market"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2978284,
+          30.1059922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3869765726",
+      "properties": {
+        "@id": "node/3869765726",
+        "name": "MRF",
+        "shop": "car_parts"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2598289,
+          30.0792229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3869765727",
+      "properties": {
+        "@id": "node/3869765727",
+        "name": "Royal Enfield",
+        "shop": "motorcycle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2773026,
+          30.091837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4030162713",
+      "properties": {
+        "@id": "node/4030162713",
+        "name": "Bike wheel repair",
+        "shop": "motorcycle_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0416785,
+          30.3264003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4030165597",
+      "properties": {
+        "@id": "node/4030165597",
+        "name": "Royal Enfield showroom & workshop",
+        "shop": "motorcycle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0531423,
+          30.3257715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4211923371",
+      "properties": {
+        "@id": "node/4211923371",
+        "name": "A. Prakash & Co",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1023649,
+          30.4567271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4211929745",
+      "properties": {
+        "@id": "node/4211929745",
+        "name": "Landour Bakehouse",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1022389,
+          30.4568405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4212014624",
+      "properties": {
+        "@id": "node/4212014624",
+        "name": "Yeti Outdoors",
+        "shop": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0782021,
+          30.4557055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4212014874",
+      "properties": {
+        "@id": "node/4212014874",
+        "name": "Chander Book Depot",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0775284,
+          30.4561298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4212014875",
+      "properties": {
+        "@id": "node/4212014875",
+        "name": "Cambridge Book Depot",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0775844,
+          30.4561717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4212109209",
+      "properties": {
+        "@id": "node/4212109209",
+        "name": "Wildcraft",
+        "shop": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0754737,
+          30.4572603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4254530091",
+      "properties": {
+        "@id": "node/4254530091",
+        "name": "General Store",
+        "name:en": "General Store",
+        "name:hi": "मोटे लाला की दुकान",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9889727,
+          30.2751828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4452840313",
+      "properties": {
+        "@id": "node/4452840313",
+        "name": "Bus ticket booking counter",
+        "name:en": "Bus ticket booking counter",
+        "shop": "ticket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2960476,
+          30.112603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4741337029",
+      "properties": {
+        "@id": "node/4741337029",
+        "name": "Future Auto Wheels",
+        "shop": "car_parts"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0369644,
+          30.3159512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4741397745",
+      "properties": {
+        "@id": "node/4741397745",
+        "amenity": "marketplace",
+        "name": "Rama Market"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0390069,
+          30.3210916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4875438421",
+      "properties": {
+        "@id": "node/4875438421",
+        "internet_access": "wlan",
+        "name": "Internet Café",
+        "name:en": "Internet Café",
+        "shop": "copyshop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2519201,
+          30.0560486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4922436621",
+      "properties": {
+        "@id": "node/4922436621",
+        "amenity": "restaurant",
+        "currency:INR": "yes",
+        "name": "Kumar Sweet Shop",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:credit_cards": "yes",
+        "shop": "confectionery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0430935,
+          30.325182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5001731227",
+      "properties": {
+        "@id": "node/5001731227",
+        "name": "Radjan marbles",
+        "name:en": "Radjan marbles",
+        "shop": "hardware"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0552302,
+          30.2947923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5001731427",
+      "properties": {
+        "@id": "node/5001731427",
+        "name": "Beer and wine",
+        "name:en": "Beer and wine",
+        "shop": "wine"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0704282,
+          30.4592325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5001731428",
+      "properties": {
+        "@id": "node/5001731428",
+        "name": "Hasan juice corner",
+        "name:en": "Hasan juice corner",
+        "shop": "beverages"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0699146,
+          30.4593894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5243723725",
+      "properties": {
+        "@id": "node/5243723725",
+        "name": "Dun Travels",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "phone": "+91 98973 35593",
+        "shop": "travel_agency",
+        "website": "https://duntravels.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0427071,
+          30.3262271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5550023323",
+      "properties": {
+        "@id": "node/5550023323",
+        "name": "Bakemasters",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0429033,
+          30.3266547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5552547922",
+      "properties": {
+        "@id": "node/5552547922",
+        "check_date": "2025-12-17",
+        "name": "BakeMasters",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0449626,
+          30.3275159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5602702457",
+      "properties": {
+        "@id": "node/5602702457",
+        "addr:city": "Quansi",
+        "addr:postcode": "248124",
+        "amenity": "marketplace",
+        "building": "house",
+        "email": "yashveersingh094@gmail.com",
+        "name": "Sangwa Dhar",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9647625,
+          30.7118511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5602717257",
+      "properties": {
+        "@id": "node/5602717257",
+        "addr:city": "Quansi",
+        "addr:postcode": "248124",
+        "amenity": "marketplace",
+        "building": "yes",
+        "name": "Quansi",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9582385,
+          30.7132323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5602725629",
+      "properties": {
+        "@id": "node/5602725629",
+        "addr:city": "Quansi",
+        "amenity": "marketplace",
+        "building": "house",
+        "name": "Pul",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9595529,
+          30.7223545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5752083856",
+      "properties": {
+        "@id": "node/5752083856",
+        "name": "Beer & wine shop",
+        "shop": "alcohol"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0830827,
+          30.4552381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5871981762",
+      "properties": {
+        "@id": "node/5871981762",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "Convent Road",
+        "amenity": "marketplace",
+        "name": "Tibetan market"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0463177,
+          30.3233972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5880453525",
+      "properties": {
+        "@id": "node/5880453525",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "Kandoli Link Road",
+        "name": "Adarsh Medical Store",
+        "shop": "chemist"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0672578,
+          30.3479331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5880453526",
+      "properties": {
+        "@id": "node/5880453526",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "Kandoli Link Road",
+        "name": "Family Store",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0672719,
+          30.3477834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5893989244",
+      "properties": {
+        "@id": "node/5893989244",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "Kandoli Link Road",
+        "name": "Vinay general Store",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0685917,
+          30.3500334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5897130451",
+      "properties": {
+        "@id": "node/5897130451",
+        "name": "Atitheya Store",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0728417,
+          30.3556733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5922312215",
+      "properties": {
+        "@id": "node/5922312215",
+        "name": "BEHL Agencies Pvt Ltd",
+        "shop": "electrical"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0525575,
+          30.3343369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5922315765",
+      "properties": {
+        "@id": "node/5922315765",
+        "name": "Shubh sports",
+        "shop": "sports"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0523717,
+          30.3344479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5922407651",
+      "properties": {
+        "@id": "node/5922407651",
+        "name": "Wrangler",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0523213,
+          30.3343794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5922412309",
+      "properties": {
+        "@id": "node/5922412309",
+        "name": "Export Surplus store",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0524199,
+          30.3344675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5927034235",
+      "properties": {
+        "@id": "node/5927034235",
+        "name": "Standard Bakers and Fast food",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.050005,
+          30.3416507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6009207495",
+      "properties": {
+        "@id": "node/6009207495",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0503459,
+          30.3410122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6009207496",
+      "properties": {
+        "@id": "node/6009207496",
+        "name": "Surya Jewellers",
+        "shop": "jewelry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0517603,
+          30.3397972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6021786150",
+      "properties": {
+        "@id": "node/6021786150",
+        "name": "Levis",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0335639,
+          30.326771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6116184002",
+      "properties": {
+        "@id": "node/6116184002",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0681016,
+          30.3621758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6123644588",
+      "properties": {
+        "@id": "node/6123644588",
+        "name": "Turtle Family Store",
+        "shop": "gift"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0747491,
+          30.3689797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6268063923",
+      "properties": {
+        "@id": "node/6268063923",
+        "name": "Jack and Jill",
+        "shop": "alcohol"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9918753,
+          30.2815076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6269076120",
+      "properties": {
+        "@id": "node/6269076120",
+        "name": "Virendra & co",
+        "shop": "furniture"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0470224,
+          30.3268842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6269078061",
+      "properties": {
+        "@id": "node/6269078061",
+        "name": "PJ Behatwala",
+        "shop": "jewelry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0466727,
+          30.3272445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6269078685",
+      "properties": {
+        "@id": "node/6269078685",
+        "name": "Khanna opticians",
+        "shop": "optician"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0467945,
+          30.3271585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6269080954",
+      "properties": {
+        "@id": "node/6269080954",
+        "name": "Ellora's",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0462097,
+          30.3287593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6276862344",
+      "properties": {
+        "@id": "node/6276862344",
+        "name": "Frontier Jewellers",
+        "shop": "jewelry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0461036,
+          30.3280328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6276865056",
+      "properties": {
+        "@id": "node/6276865056",
+        "name": "World of Titan",
+        "shop": "watches"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0461189,
+          30.3280275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6276865421",
+      "properties": {
+        "@id": "node/6276865421",
+        "name": "Tanishq",
+        "shop": "jewelry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0454777,
+          30.327931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6276867301",
+      "properties": {
+        "@id": "node/6276867301",
+        "addr:city": "Dehradun",
+        "addr:housenumber": "21",
+        "addr:postcode": "248001",
+        "addr:street": "Rajpur Rd, Chukkuwala",
+        "brand": "Bata",
+        "brand:wikidata": "Q688082",
+        "brand:wikipedia": "en:Bata (company)",
+        "name": "Bata",
+        "opening_hours": "Mo-Sa 10:00-22:00",
+        "shop": "shoes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0455642,
+          30.3279813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6290567116",
+      "properties": {
+        "@id": "node/6290567116",
+        "name": "Sapna studio",
+        "shop": "photo_studio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0507281,
+          30.3407873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6327390215",
+      "properties": {
+        "@id": "node/6327390215",
+        "addr:city": "Dehradun",
+        "addr:housenumber": "15/2/4",
+        "addr:postcode": "248001",
+        "addr:street": "Doon Vihar",
+        "name": "Vidya Art Press",
+        "opening_hours": "Mo-Sa 09:30-20:00",
+        "phone": "097192 40664",
+        "shop": "copyshop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0695589,
+          30.3644914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6327434933",
+      "properties": {
+        "@id": "node/6327434933",
+        "addr:city": "Dehradun",
+        "addr:housenumber": "142",
+        "addr:postcode": "248001",
+        "addr:street": "Rajpur-Mussoorie Road",
+        "name": "Anjali Dairy",
+        "opening_hours": "05:00-22:00",
+        "shop": "dairy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0679676,
+          30.3625621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6327453491",
+      "properties": {
+        "@id": "node/6327453491",
+        "name": "Soumya Boutique",
+        "shop": "boutique"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0691744,
+          30.3587479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6327453492",
+      "properties": {
+        "@id": "node/6327453492",
+        "name": "Bakery plus",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0701548,
+          30.3587479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6327453502",
+      "properties": {
+        "@id": "node/6327453502",
+        "name": "Bachat Superstore",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0718324,
+          30.3606168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6357824618",
+      "properties": {
+        "@id": "node/6357824618",
+        "name": "Standard Bakers and confections",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.035318,
+          30.3256043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6369598773",
+      "properties": {
+        "@id": "node/6369598773",
+        "name": "Asian Book Depot",
+        "shop": "stationery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0466639,
+          30.3207011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6402091453",
+      "properties": {
+        "@id": "node/6402091453",
+        "name": "Puri Opticals",
+        "shop": "optician"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0555468,
+          30.3364409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6402096586",
+      "properties": {
+        "@id": "node/6402096586",
+        "name": "Anandapuri",
+        "shop": "pastry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.055189,
+          30.3363331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6447027085",
+      "properties": {
+        "@id": "node/6447027085",
+        "name": "Bike Service",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2918266,
+          30.1142122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6581821449",
+      "properties": {
+        "@id": "node/6581821449",
+        "name": "Mdda Complex",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0630965,
+          30.3131977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6591200502",
+      "properties": {
+        "@id": "node/6591200502",
+        "addr:housenumber": "44",
+        "addr:postcode": "248001",
+        "addr:street": "General Mahadev Singh (GMS) Road",
+        "name": "Da Garage - Workshop & Parts",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "phone": "+918826457344",
+        "shop": "motorcycle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0137568,
+          30.321079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6598610385",
+      "properties": {
+        "@id": "node/6598610385",
+        "name": "Royal Salon - Men hairdresser & barber",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0539705,
+          30.3348121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6738229797",
+      "properties": {
+        "@id": "node/6738229797",
+        "brand": "Hyundai",
+        "name": "DPM",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0325386,
+          30.2876682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6738230474",
+      "properties": {
+        "@id": "node/6738230474",
+        "amenity": "fuel",
+        "brand": "Indian Oil",
+        "fuel:diesel": "yes",
+        "name": "Shaktimaan Filling Station",
+        "shop": "no",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0404209,
+          30.3057062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7856165683",
+      "properties": {
+        "@id": "node/7856165683",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0715523,
+          30.3293097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8220991566",
+      "properties": {
+        "@id": "node/8220991566",
+        "addr:city": "Uttarakhand",
+        "addr:housenumber": "Salan Gaon",
+        "addr:postcode": "248009",
+        "addr:street": ", Purkal Gaon, Dehradun, Uttarakhand 248009",
+        "clothes": "women",
+        "fair_trade": "yes",
+        "name": "Purkal Stree Shakti",
+        "organic": "yes",
+        "shop": "clothes",
+        "website": "https://www.purkalstreeshakti.org/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0633432,
+          30.409037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8257970840",
+      "properties": {
+        "@id": "node/8257970840",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "Chakrata Road",
+        "name": "Firstcry",
+        "organic": "yes",
+        "payment:cash": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "baby_goods",
+        "website": "http://firstcry.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0238368,
+          30.3333379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8258004051",
+      "properties": {
+        "@id": "node/8258004051",
+        "addr:city": "Uttarakhand",
+        "addr:postcode": "248003",
+        "addr:street": "Haridwar Road",
+        "name": "Firstcry",
+        "organic": "yes",
+        "payment:cash": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "baby_goods",
+        "website": "http://firstcry.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0484408,
+          30.307542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8258018235",
+      "properties": {
+        "@id": "node/8258018235",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "Rajpur-Mussoorie Road",
+        "name": "Firstcry",
+        "organic": "yes",
+        "payment:cash": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "baby_goods",
+        "website": "http://firstcry.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0446481,
+          30.3278742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8306209719",
+      "properties": {
+        "@id": "node/8306209719",
+        "addr:city": "Dehradun",
+        "addr:country": "IN",
+        "addr:housenumber": "30",
+        "addr:postcode": "248001",
+        "addr:street": "Dhamawala bazaar",
+        "email": "tarvindersahdev@gmail.com",
+        "image": "https://goo.gl/maps/j33rJyoR9E9RLQX97",
+        "internet_access": "wlan",
+        "name": "Sahdev Jewellers",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "operator": "tervinder",
+        "payment:american_express": "yes",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:discover_card": "yes",
+        "payment:maestro": "yes",
+        "payment:mastercard": "yes",
+        "payment:notes": "yes",
+        "payment:telephone_cards": "yes",
+        "payment:visa": "yes",
+        "payment:visa_debit": "yes",
+        "payment:visa_electron": "yes",
+        "phone": "7500850022",
+        "shop": "jewelry",
+        "website": "https://www.dooncashyourgold.com/",
+        "website:stock": "www.sahdevjewellers.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0364731,
+          30.3197591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8344241311",
+      "properties": {
+        "@id": "node/8344241311",
+        "name": "General Store",
+        "shop": "general"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0305415,
+          30.3353182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8345873098",
+      "properties": {
+        "@id": "node/8345873098",
+        "name": "Book Store",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0305127,
+          30.3352854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8345885731",
+      "properties": {
+        "@id": "node/8345885731",
+        "name": "Games Store",
+        "shop": "sports"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0308362,
+          30.3327365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8591321087",
+      "properties": {
+        "@id": "node/8591321087",
+        "name": "The Chandni Chowk Collection",
+        "shop": "interior_decoration"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0384877,
+          30.321445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9196195117",
+      "properties": {
+        "@id": "node/9196195117",
+        "addr:housenumber": "77",
+        "addr:street": "Paltan Bazar",
+        "name": "Queen Cosmetics",
+        "phone": "9045466000",
+        "shop": "beauty"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0389256,
+          30.3218626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9196195118",
+      "properties": {
+        "@id": "node/9196195118",
+        "addr:street": "Paltan Bazar",
+        "name": "Narang Ethnics",
+        "opening_hours": "Mo-Su 10:00-18:00+",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0390252,
+          30.3218873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9199220617",
+      "properties": {
+        "@id": "node/9199220617",
+        "addr:postcode": "248001",
+        "addr:street": "Rajpur-Mussoorie Road",
+        "brand": "Big Bazaar",
+        "brand:wikidata": "Q3631008",
+        "name": "Big Bazaar",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0444961,
+          30.3272022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9207875917",
+      "properties": {
+        "@id": "node/9207875917",
+        "addr:street": "Mohini Road",
+        "name": "Hari Store",
+        "opening_hours": "Mo-Sa 09:00-22:00",
+        "shop": "department_store"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.059009,
+          30.3080206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9310249117",
+      "properties": {
+        "@id": "node/9310249117",
+        "addr:street": "Paltan Bazar",
+        "name": "Manchanda Sweets",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "shop": "confectionery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0360972,
+          30.319251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9334514118",
+      "properties": {
+        "@id": "node/9334514118",
+        "addr:street": "Rajpur-Mussoorie Road",
+        "name": "A.N John Salon",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0465765,
+          30.3275184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9381729639",
+      "properties": {
+        "@id": "node/9381729639",
+        "name": "Vishal Mart",
+        "shop": "mall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0156842,
+          30.3070839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9381749548",
+      "properties": {
+        "@id": "node/9381749548",
+        "brand": "Decathlon",
+        "brand:wikidata": "Q509349",
+        "check_date": "2023-04-22",
+        "name": "Decathalon",
+        "shop": "sports"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.043676,
+          30.2892083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10660377972",
+      "properties": {
+        "@id": "node/10660377972",
+        "addr:city": "Rishikesh",
+        "addr:postcode": "249201",
+        "addr:street": "Rishikesh Bypass",
+        "name": "Apna Bazaar",
+        "opening_hours": "Mo-Sa 09:00-19:30",
+        "operator": "THDC Colony",
+        "payment:cards": "yes",
+        "payment:cash": "yes",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.283686,
+          30.1094502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10732649259",
+      "properties": {
+        "@id": "node/10732649259",
+        "name": "Tribes India",
+        "shop": "gift"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0599382,
+          30.3400458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10844974126",
+      "properties": {
+        "@id": "node/10844974126",
+        "check_date": "2023-04-22",
+        "name": "Narula Enterprises",
+        "shop": "bicycle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0422528,
+          30.3239678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10875856194",
+      "properties": {
+        "@id": "node/10875856194",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "Indira Colony Road",
+        "name": "Smile Store",
+        "opening_hours": "Mo-Sa 09:00-21:00",
+        "phone": "09756204181",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0049336,
+          30.3221179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10875904395",
+      "properties": {
+        "@id": "node/10875904395",
+        "addr:city": "Dehraun",
+        "addr:postcode": "248001",
+        "addr:street": "Ballupur Road",
+        "name": "Taneja optical co.",
+        "phone": "08279783989",
+        "shop": "optician"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0104829,
+          30.3323501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10919362917",
+      "properties": {
+        "@id": "node/10919362917",
+        "name": "Sony General Store",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0624339,
+          30.2690746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11419811136",
+      "properties": {
+        "@id": "node/11419811136",
+        "addr:city": "Dehradun",
+        "addr:district": "Dehradun",
+        "addr:postcode": "248003",
+        "addr:street": "Kaulagarh Road",
+        "name": "Paro perfumes",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "operator": "international perfume fragrance",
+        "payment:cash": "yes",
+        "phone": "7017856627",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0111404,
+          30.3516279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11459497570",
+      "properties": {
+        "@id": "node/11459497570",
+        "name": "Shama Cycle Repairing Center",
+        "shop": "bicycle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.302917,
+          30.1137849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11691647041",
+      "properties": {
+        "@id": "node/11691647041",
+        "name": "times square MALL",
+        "shop": "mall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0664127,
+          30.3276665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11691647043",
+      "properties": {
+        "@id": "node/11691647043",
+        "name": "suvidha supermarket STORE",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0659754,
+          30.3309226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11691647044",
+      "properties": {
+        "@id": "node/11691647044",
+        "name": "smart poinT",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0648785,
+          30.3263007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11691647045",
+      "properties": {
+        "@id": "node/11691647045",
+        "name": "chawlas general store",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0645821,
+          30.3244998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11691647047",
+      "properties": {
+        "@id": "node/11691647047",
+        "name": "lovely sweet shop S",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0660051,
+          30.331847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11691647050",
+      "properties": {
+        "@id": "node/11691647050",
+        "name": "crossroads mall K",
+        "shop": "mall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0538222,
+          30.3329526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11718338828",
+      "properties": {
+        "@id": "node/11718338828",
+        "name": "RAJ GIFT SHOP",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0649309,
+          30.3275298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11718341810",
+      "properties": {
+        "@id": "node/11718341810",
+        "name": "NAUSHAD HAIR SALOON",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0593571,
+          30.3297372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11718351216",
+      "properties": {
+        "@id": "node/11718351216",
+        "name": "LAPPU GENERAL STORE",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0652886,
+          30.3287121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11718351804",
+      "properties": {
+        "@id": "node/11718351804",
+        "name": "SANDEEP PROVISON STORE",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0632709,
+          30.3269648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11718354338",
+      "properties": {
+        "@id": "node/11718354338",
+        "name": "ASIF HAIR SALOON",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0592221,
+          30.3298188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11778277254",
+      "properties": {
+        "@id": "node/11778277254",
+        "addr:housenumber": "219/1",
+        "addr:street": "Park road",
+        "name": "Dehradooni",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0162418,
+          30.3162543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11825786919",
+      "properties": {
+        "@id": "node/11825786919",
+        "contact:email": "rozaanaitpark@gmail.com",
+        "contact:phone": "7300537504",
+        "name": "Rozaana",
+        "opening_hours": "09:30-11:00",
+        "shop": "department_store"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0436081,
+          30.3256547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11860331847",
+      "properties": {
+        "@id": "node/11860331847",
+        "name": "Honda",
+        "shop": "motorcycle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2319134,
+          30.0604546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11909451468",
+      "properties": {
+        "@id": "node/11909451468",
+        "addr:city": "Dehradun",
+        "addr:district": "Dehradun",
+        "addr:housenumber": "Clarion Hotel",
+        "addr:postcode": "248007",
+        "addr:street": "Nanda Ki Chowki",
+        "name": "Affinity Express Dehradun Hair & Beauty Studio",
+        "operator": "Clarion Hotel",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9540282,
+          30.3429867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12093491701",
+      "properties": {
+        "@id": "node/12093491701",
+        "name": "Yadav Store",
+        "shop": "grocery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0607771,
+          30.3026627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12094828801",
+      "properties": {
+        "@id": "node/12094828801",
+        "name": "Town Pharmacy & Opticals",
+        "shop": "medical_supply"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0559166,
+          30.3015227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12119801701",
+      "properties": {
+        "@id": "node/12119801701",
+        "addr:postcode": "248001",
+        "addr:street": "New Cantt Road, Survey of India Park, Hathibarkala",
+        "name": "Centrio Mall",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "shop": "mall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0479563,
+          30.3433787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12177013927",
+      "properties": {
+        "@id": "node/12177013927",
+        "addr:district": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "YAMUNA COLONY",
+        "name": "BOOBA AND BOOBI A FAMILY SALOON",
+        "operator": "TRIPTI GUSAIN",
+        "payment:cash": "yes",
+        "payment:google_pay": "yes",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0299676,
+          30.3261749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12593113009",
+      "properties": {
+        "@id": "node/12593113009",
+        "name": "Trek The Himalayas Renting Store and Pickup Point",
+        "shop": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0377834,
+          30.3162203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13202254193",
+      "properties": {
+        "@id": "node/13202254193",
+        "addr:city": "Dehradun",
+        "addr:district": "Dehradun",
+        "addr:housenumber": "77/8",
+        "addr:postcode": "248001",
+        "addr:street": "Dilaram Chowk, Rajpur Road, Dilaram Bazar",
+        "clothes": "women;men;children;babies;denim;underwear;sports;hats",
+        "contact:facebook": "https://www.facebook.com/kalraclothing/",
+        "name": "Kalra Export House",
+        "opening_hours": "Mo-Su 10:00-21:30",
+        "operator": "Kalra Export House",
+        "payment:app": "yes",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "payment:visa_debit": "yes",
+        "phone": "+91-135-3506259",
+        "shop": "clothes",
+        "toilets": "yes",
+        "website": "https://www.kalraclothing.in/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0550625,
+          30.3362748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13206148175",
+      "properties": {
+        "@id": "node/13206148175",
+        "name": "Raj Store",
+        "opening_hours": "Mo-Su 07:30-22:00",
+        "payment:app": "yes",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0834171,
+          30.3436089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13206148176",
+      "properties": {
+        "@id": "node/13206148176",
+        "shop": "greengrocer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0833431,
+          30.3436438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13208432206",
+      "properties": {
+        "@id": "node/13208432206",
+        "branch": "Rajpur Road",
+        "brand": "Cromā",
+        "brand:wikidata": "Q5187683",
+        "name": "Cromā Tower , Allen Institute",
+        "opening_hours": "Mo-Su 11:00-21:30",
+        "payment:cash": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:online_payment": "yes",
+        "payment:visa": "yes",
+        "phone": "08588006438",
+        "shop": "electronics",
+        "website": "https://store.croma.com/croma-rajpur-road-electronics-retail-and-repair-shop-rajpur-road-dehradun-263534/Home"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0504092,
+          30.3332404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13247614049",
+      "properties": {
+        "@id": "node/13247614049",
+        "alt_name": "Natraj Book Shop",
+        "books": "adults;children;comic",
+        "name": "Natraj Publishers",
+        "opening_hours": "Mo-Sa 10:00-20:00",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0567483,
+          30.3370097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13261786001",
+      "properties": {
+        "@id": "node/13261786001",
+        "name": "Half B.COM",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0674539,
+          30.3614927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13261802101",
+      "properties": {
+        "@id": "node/13261802101",
+        "name": "Kumar Sweet Shop",
+        "shop": "confectionery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0680823,
+          30.3627223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13269926402",
+      "properties": {
+        "@id": "node/13269926402",
+        "shop": "kiosk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0783472,
+          30.3317101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13269926901",
+      "properties": {
+        "@id": "node/13269926901",
+        "shop": "kiosk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0782693,
+          30.3316195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13270650921",
+      "properties": {
+        "@id": "node/13270650921",
+        "name": "National Book House",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0421414,
+          30.3223269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13270717801",
+      "properties": {
+        "@id": "node/13270717801",
+        "name": "Theobroma",
+        "shop": "pastry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0447584,
+          30.3268126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13512070202",
+      "properties": {
+        "@id": "node/13512070202",
+        "name": "Ashok Departmental Store",
+        "shop": "department_store"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0503817,
+          30.3000446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13784739320",
+      "properties": {
+        "@id": "node/13784739320",
+        "check_date": "2026-05-01",
+        "name": "Serendipity Nursery",
+        "shop": "garden_centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0847907,
+          30.3774394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13789355686",
+      "properties": {
+        "@id": "node/13789355686",
+        "check_date": "2026-05-02",
+        "shop": "jewelry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0753865,
+          30.3700181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13789355687",
+      "properties": {
+        "@id": "node/13789355687",
+        "check_date": "2026-05-02",
+        "shop": "jewelry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0744386,
+          30.3691572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13789355689",
+      "properties": {
+        "@id": "node/13789355689",
+        "check_date": "2026-05-02",
+        "name": "Kaveri",
+        "shop": "jewelry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0697015,
+          30.3646624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13789355690",
+      "properties": {
+        "@id": "node/13789355690",
+        "check_date": "2026-05-02",
+        "name": "Reliance Digital",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0691545,
+          30.3636319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13789355691",
+      "properties": {
+        "@id": "node/13789355691",
+        "check_date": "2026-05-02",
+        "name": "Zudio",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0683327,
+          30.3627077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13789355695",
+      "properties": {
+        "@id": "node/13789355695",
+        "check_date": "2026-05-02",
+        "name": "Westside",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0611026,
+          30.3418171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13789355697",
+      "properties": {
+        "@id": "node/13789355697",
+        "check_date": "2026-05-02",
+        "name": "Pantaloons",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0573536,
+          30.3376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13789362803",
+      "properties": {
+        "@id": "node/13789362803",
+        "check_date": "2026-05-02",
+        "name": "Adidas",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0432574,
+          30.3258422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13873903491",
+      "properties": {
+        "@id": "node/13873903491",
+        "addr:city": "Bidholi",
+        "addr:district": "Dehradun",
+        "addr:housenumber": "CX59 + 4HC",
+        "addr:postcode": "248007",
+        "addr:street": "Doon Scolars Rd, Bidholi, Kharakhet",
+        "name": "Chacha ki Dukaan",
+        "payment:cash": "yes",
+        "payment:upi": "yes",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9689338,
+          30.4078398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13959309937",
+      "properties": {
+        "@id": "node/13959309937",
+        "addr:city": "Dehradun",
+        "addr:district": "DEHRADUN",
+        "addr:housenumber": "39",
+        "addr:postcode": "248001",
+        "addr:street": "39, Tilak Rd, opposite pnb bank, Tilak Nagar, Khurbura Mohalla, Dehradun, Uttarakhand 248001",
+        "name": "VIP BRASS BAND",
+        "opening_hours": "24/7",
+        "payment:account_cards": "yes",
+        "payment:app": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "8869812927",
+        "shop": "music"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0326875,
+          30.3218797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13973442119",
+      "properties": {
+        "@id": "node/13973442119",
+        "name": "Picture Palace Bus Ticket Office",
+        "shop": "ticket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0825968,
+          30.4537391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13975215885",
+      "properties": {
+        "@id": "node/13975215885",
+        "shop": "ticket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0600979,
+          30.3755583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14006524501",
+      "properties": {
+        "@id": "node/14006524501",
+        "addr:street": "Rajpur-Mussoorie Road",
+        "name": "Bawa Glass House",
+        "shop": "art"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0423439,
+          30.3245684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14051829531",
+      "properties": {
+        "@id": "node/14051829531",
+        "addr:city": "Dehradun",
+        "addr:district": "Dehradun",
+        "addr:postcode": "248001",
+        "addr:street": "Opposite DAV P.G. College, Karanpur",
+        "name": "Shanti Pustak Bhandar",
+        "opening_hours": "Mo-Sun 10 am–4 pm, 5–8:30 pm",
+        "payment:cards": "yes",
+        "payment:cash": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "099974 18840",
+        "shop": "stationery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.056748,
+          30.328414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14080059475",
+      "properties": {
+        "@id": "node/14080059475",
+        "addr:city": "Mussoorie",
+        "addr:housenumber": "Picture Palace",
+        "addr:postcode": "248179",
+        "addr:street": "Near Mall Road",
+        "description": "Tea,Milk,Samosas,Bread Pakora and traditional sweets",
+        "name": "Delhi Sweet House",
+        "shop": "confectionery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0814824,
+          30.4545271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14088651101",
+      "properties": {
+        "@id": "node/14088651101",
+        "addr:housenumber": "104/4",
+        "addr:postcode": "248001",
+        "addr:street": "Ballupur Road",
+        "check_date": "2026-09-17",
+        "email": "srinivasrao0869@proton.me",
+        "internet_access": "wlan",
+        "level": "0",
+        "name": "Srinivas Home",
+        "shop": "car_parts"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0119107,
+          30.3330743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14344529709",
+      "properties": {
+        "@id": "node/14344529709",
+        "addr:city": "Dehradun",
+        "addr:postcode": "248171",
+        "addr:street": "Jai Colony, Kailash Pur",
+        "email": "info@himalayashelter.com",
+        "mobile": "+91 9458386006",
+        "name": "Himalaya Shelter",
+        "shop": "travel_agency",
+        "website": "https://www.himalayashelter.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9795866,
+          30.2946914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14405781901",
+      "properties": {
+        "@id": "node/14405781901",
+        "check_date": "2026-11-22",
+        "check_date:opening_hours": "2026-11-22",
+        "name": "Sanjay Traders",
+        "opening_hours": "Fr-We 09:00-20:00",
+        "phone": "+919897003858",
+        "shop": "tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2992285,
+          30.1040994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14412287001",
+      "properties": {
+        "@id": "node/14412287001",
+        "check_date": "2026-11-24",
+        "check_date:opening_hours": "2026-11-24",
+        "internet_access": "wlan",
+        "name": "R.J Super Mart",
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "phone": "+919258188992;01353647354",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.271248,
+          30.0585324
+        ]
+      }
+    }
+  ]
+}

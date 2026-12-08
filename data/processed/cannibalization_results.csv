@@ -1,0 +1,768 @@
+store_1,store_2,distance_meters,cluster_1,cluster_2,potential_overlap
+Local Vegetable Market,Ahuja Dairy,136.59,0,0,Yes
+Local Vegetable Market,Chanchal Dairy and Sweets,157.47,0,0,Yes
+Local Vegetable Market,Unnamed OSM feature,142.61,0,0,Yes
+Local Vegetable Market,Unnamed OSM feature,170.82,0,0,Yes
+Local Vegetable Market,Rahul Dairy,265.88,0,0,Yes
+Local Vegetable Market,Town Pharmacy & Opticals,436.84,0,0,Yes
+Local Vegetable Market,Ashok Departmental Store,213.68,0,0,Yes
+Vishal Mega Mart,Unnamed OSM feature,393.45,1,1,Yes
+Vishal Mega Mart,BEHL Agencies Pvt Ltd,486.68,1,1,Yes
+Vishal Mega Mart,Shubh sports,495.21,1,1,Yes
+Vishal Mega Mart,Export Surplus store,490.12,1,1,Yes
+Vishal Mega Mart,Puri Opticals,124.39,1,1,Yes
+Vishal Mega Mart,Anandapuri,160.7,1,1,Yes
+Vishal Mega Mart,Royal Salon - Men hairdresser & barber,345.66,1,1,Yes
+Vishal Mega Mart,Tribes India,475.44,1,1,Yes
+Vishal Mega Mart,Kalra Export House,174.2,1,1,Yes
+Vishal Mega Mart,Natraj Publishers,30.29,1,1,Yes
+Vishal Mega Mart,Pantaloons,109.56,1,1,Yes
+Unnamed OSM feature,Unnamed OSM feature,290.22,1,1,Yes
+Unnamed OSM feature,Nanny's Bakery,352.74,1,1,Yes
+Unnamed OSM feature,Cross Road Mall,291.54,1,1,Yes
+Unnamed OSM feature,BEHL Agencies Pvt Ltd,118.24,1,1,Yes
+Unnamed OSM feature,Shubh sports,115.9,1,1,Yes
+Unnamed OSM feature,Wrangler,124.92,1,1,Yes
+Unnamed OSM feature,Export Surplus store,111.55,1,1,Yes
+Unnamed OSM feature,Puri Opticals,270.94,1,1,Yes
+Unnamed OSM feature,Anandapuri,235.01,1,1,Yes
+Unnamed OSM feature,Royal Salon - Men hairdresser & barber,104.99,1,1,Yes
+Unnamed OSM feature,crossroads mall K,272.99,1,1,Yes
+Unnamed OSM feature,Kalra Export House,221.25,1,1,Yes
+Unnamed OSM feature,"Cromā Tower , Allen Institute",342.19,1,1,Yes
+Unnamed OSM feature,Natraj Publishers,402.43,1,1,Yes
+Unnamed OSM feature,Pantaloons,485.48,1,1,Yes
+Motorbike market,Fruit & veg market,354.29,-1,-1,Yes
+Motorbike market,Sanjay Traders,337.57,-1,-1,Yes
+JHANDA MOHALLA,Ram Leela Bazar,266.8,1,1,Yes
+JHANDA MOHALLA,Meedo Complex,401.6,1,1,Yes
+JHANDA MOHALLA,Sabzi Mandi,345.81,1,1,Yes
+JHANDA MOHALLA,Manchanda Sweets,499.46,1,1,Yes
+JHANDA MOHALLA,VIP BRASS BAND,470.34,1,1,Yes
+Ram Leela Bazar,Sabzi Mandi,81.87,1,1,Yes
+Ram Leela Bazar,Future Auto Wheels,496.57,1,1,Yes
+Ram Leela Bazar,Sahdev Jewellers,297.17,1,1,Yes
+Ram Leela Bazar,Manchanda Sweets,255.02,1,1,Yes
+Ram Leela Bazar,VIP BRASS BAND,304.36,1,1,Yes
+Unnamed OSM feature,English Book Depot,228.59,1,1,Yes
+Unnamed OSM feature,Bike wheel repair,95.51,1,1,Yes
+Unnamed OSM feature,Kumar Sweet Shop,131.13,1,1,Yes
+Unnamed OSM feature,Dun Travels,9.21,1,1,Yes
+Unnamed OSM feature,Bakemasters,45.26,1,1,Yes
+Unnamed OSM feature,BakeMasters,258.36,1,1,Yes
+Unnamed OSM feature,Tibetan market,476.58,1,1,Yes
+Unnamed OSM feature,Virendra & co,422.99,1,1,Yes
+Unnamed OSM feature,PJ Behatwala,398.47,1,1,Yes
+Unnamed OSM feature,Khanna opticians,407.42,1,1,Yes
+Unnamed OSM feature,Ellora's,436.17,1,1,Yes
+Unnamed OSM feature,Frontier Jewellers,381.85,1,1,Yes
+Unnamed OSM feature,World of Titan,382.82,1,1,Yes
+Unnamed OSM feature,Tanishq,324.91,1,1,Yes
+Unnamed OSM feature,Bata,334.92,1,1,Yes
+Unnamed OSM feature,Firstcry,258.26,1,1,Yes
+Unnamed OSM feature,Big Bazaar,202.06,1,1,Yes
+Unnamed OSM feature,A.N John Salon,398.84,1,1,Yes
+Unnamed OSM feature,Narula Enterprises,262.62,1,1,Yes
+Unnamed OSM feature,Rozaana,115.52,1,1,Yes
+Unnamed OSM feature,National Book House,444.93,1,1,Yes
+Unnamed OSM feature,Theobroma,208.58,1,1,Yes
+Unnamed OSM feature,Adidas,76.34,1,1,Yes
+Unnamed OSM feature,Bawa Glass House,195.29,1,1,Yes
+English Book Depot,Ellora's Melting moments,376.62,1,1,Yes
+English Book Depot,Unnamed OSM feature,454.06,1,1,Yes
+English Book Depot,Unnamed OSM feature,471.26,1,1,Yes
+English Book Depot,Bike wheel repair,314.31,1,1,Yes
+English Book Depot,Kumar Sweet Shop,275.71,1,1,Yes
+English Book Depot,Dun Travels,228.75,1,1,Yes
+English Book Depot,Bakemasters,193.51,1,1,Yes
+English Book Depot,BakeMasters,42.06,1,1,Yes
+English Book Depot,Tibetan market,441.33,1,1,Yes
+English Book Depot,Virendra & co,212.11,1,1,Yes
+English Book Depot,PJ Behatwala,176.69,1,1,Yes
+English Book Depot,Khanna opticians,188.1,1,1,Yes
+English Book Depot,Ellora's,221.98,1,1,Yes
+English Book Depot,Frontier Jewellers,156.14,1,1,Yes
+English Book Depot,World of Titan,156.92,1,1,Yes
+English Book Depot,Tanishq,106.17,1,1,Yes
+English Book Depot,Bata,115.6,1,1,Yes
+English Book Depot,Firstcry,82.05,1,1,Yes
+English Book Depot,Big Bazaar,32.94,1,1,Yes
+English Book Depot,A.N John Salon,172.01,1,1,Yes
+English Book Depot,Narula Enterprises,432.36,1,1,Yes
+English Book Depot,Rozaana,204.1,1,1,Yes
+English Book Depot,Theobroma,38.67,1,1,Yes
+English Book Depot,Adidas,210.23,1,1,Yes
+English Book Depot,Bawa Glass House,373.92,1,1,Yes
+"Parsvnath Eleganza Mall,",Tribes India,311.83,1,1,Yes
+"Parsvnath Eleganza Mall,",Westside,138.22,1,1,Yes
+Unnamed OSM feature,Adarsh Medical Store,256.48,-1,-1,Yes
+Unnamed OSM feature,Family Store,270.62,-1,-1,Yes
+Unnamed OSM feature,Vinay general Store,9.9,-1,-1,Yes
+Pacific Mall,Unnamed OSM feature,220.73,2,2,Yes
+Pacific Mall,Vidya Art Press,221.73,2,2,Yes
+Pacific Mall,Anjali Dairy,481.52,2,2,Yes
+Pacific Mall,Kumar Sweet Shop,460.61,2,2,Yes
+Pacific Mall,Unnamed OSM feature,497.18,2,2,Yes
+Pacific Mall,Kaveri,199.1,2,2,Yes
+Pacific Mall,Reliance Digital,324.87,2,2,Yes
+Pacific Mall,Zudio,450.91,2,2,Yes
+Unnamed OSM feature,Unnamed OSM feature,293.43,2,2,Yes
+Unnamed OSM feature,Vidya Art Press,5.77,2,2,Yes
+Unnamed OSM feature,Anjali Dairy,263.05,2,2,Yes
+Unnamed OSM feature,Bachat Superstore,487.87,2,2,Yes
+Unnamed OSM feature,Half B.COM,389.98,2,2,Yes
+Unnamed OSM feature,Kumar Sweet Shop,242.13,2,2,Yes
+Unnamed OSM feature,Kaveri,24.47,2,2,Yes
+Unnamed OSM feature,Reliance Digital,104.32,2,2,Yes
+Unnamed OSM feature,Zudio,230.83,2,2,Yes
+Tuck Shop,General Store,23.64,-1,-1,Yes
+Tuck Shop,Book Store,23.98,-1,-1,Yes
+Tuck Shop,Games Store,272.57,-1,-1,Yes
+Unnamed OSM feature,Nanny's Bakery,66.62,1,1,Yes
+Unnamed OSM feature,Cross Road Mall,10.1,1,1,Yes
+Unnamed OSM feature,BEHL Agencies Pvt Ltd,214.62,1,1,Yes
+Unnamed OSM feature,Shubh sports,235.45,1,1,Yes
+Unnamed OSM feature,Wrangler,232.86,1,1,Yes
+Unnamed OSM feature,Export Surplus store,234.21,1,1,Yes
+Unnamed OSM feature,Puri Opticals,430.83,1,1,Yes
+Unnamed OSM feature,Anandapuri,408.31,1,1,Yes
+Unnamed OSM feature,Royal Salon - Men hairdresser & barber,221.3,1,1,Yes
+Unnamed OSM feature,crossroads mall K,18.6,1,1,Yes
+Unnamed OSM feature,Kalra Export House,398.68,1,1,Yes
+Unnamed OSM feature,"Cromā Tower , Allen Institute",342.35,1,1,Yes
+Guleria general store,Unnamed OSM feature,14.15,3,3,Yes
+Guleria general store,Unnamed OSM feature,62.8,3,3,Yes
+Guleria general store,clothes store,292.47,3,3,Yes
+Guleria general store,rana general store,274.3,3,3,Yes
+Guleria general store,rana electrical,277.39,3,3,Yes
+Guleria general store,Unnamed OSM feature,186.54,3,3,Yes
+Guleria general store,good morning general store,111.85,3,3,Yes
+Guleria general store,ground,43.8,3,3,Yes
+Guleria general store,Unnamed OSM feature,40.54,3,3,Yes
+Guleria general store,Unnamed OSM feature,47.79,3,3,Yes
+Guleria general store,sabzi mandi,263.47,3,3,Yes
+teen gift gallery,zorko,441.12,3,3,Yes
+teen gift gallery,clothes store,291.7,3,3,Yes
+teen gift gallery,rana general store,310.05,3,3,Yes
+teen gift gallery,rana electrical,306.89,3,3,Yes
+teen gift gallery,Unnamed OSM feature,401.27,3,3,Yes
+teen gift gallery,good morning general store,470.81,3,3,Yes
+teen gift gallery,sabzi mandi,367.09,3,3,Yes
+zorko,giftology,255.72,3,-1,Yes
+Unnamed OSM feature,Unnamed OSM feature,54.99,3,3,Yes
+Unnamed OSM feature,clothes store,278.55,3,3,Yes
+Unnamed OSM feature,rana general store,260.4,3,3,Yes
+Unnamed OSM feature,rana electrical,263.48,3,3,Yes
+Unnamed OSM feature,Unnamed OSM feature,173.06,3,3,Yes
+Unnamed OSM feature,good morning general store,97.8,3,3,Yes
+Unnamed OSM feature,ground,29.83,3,3,Yes
+Unnamed OSM feature,Unnamed OSM feature,26.58,3,3,Yes
+Unnamed OSM feature,Unnamed OSM feature,34.97,3,3,Yes
+Unnamed OSM feature,sabzi mandi,250.29,3,3,Yes
+Unnamed OSM feature,clothes store,267.74,3,3,Yes
+Unnamed OSM feature,rana general store,250.51,3,3,Yes
+Unnamed OSM feature,rana electrical,253.38,3,3,Yes
+Unnamed OSM feature,Unnamed OSM feature,173.15,3,3,Yes
+Unnamed OSM feature,good morning general store,94.39,3,3,Yes
+Unnamed OSM feature,ground,54.57,3,3,Yes
+Unnamed OSM feature,Unnamed OSM feature,54.17,3,3,Yes
+Unnamed OSM feature,Unnamed OSM feature,66.24,3,3,Yes
+Unnamed OSM feature,sabzi mandi,211.51,3,3,Yes
+clothes store,rana general store,18.35,3,3,Yes
+clothes store,rana electrical,15.2,3,3,Yes
+clothes store,Unnamed OSM feature,109.74,3,3,Yes
+clothes store,good morning general store,180.97,3,3,Yes
+clothes store,ground,248.73,3,3,Yes
+clothes store,Unnamed OSM feature,251.98,3,3,Yes
+clothes store,Unnamed OSM feature,245.76,3,3,Yes
+clothes store,sabzi mandi,150.67,3,3,Yes
+rana general store,rana electrical,3.16,3,3,Yes
+rana general store,Unnamed OSM feature,91.45,3,3,Yes
+rana general store,good morning general store,162.91,3,3,Yes
+rana general store,ground,230.57,3,3,Yes
+rana general store,Unnamed OSM feature,233.82,3,3,Yes
+rana general store,Unnamed OSM feature,227.5,3,3,Yes
+rana general store,sabzi mandi,145.88,3,3,Yes
+rana electrical,Unnamed OSM feature,94.61,3,3,Yes
+rana electrical,good morning general store,165.97,3,3,Yes
+rana electrical,ground,233.65,3,3,Yes
+rana electrical,Unnamed OSM feature,236.9,3,3,Yes
+rana electrical,Unnamed OSM feature,230.61,3,3,Yes
+rana electrical,sabzi mandi,146.33,3,3,Yes
+Unnamed OSM feature,good morning general store,79.25,3,3,Yes
+Unnamed OSM feature,ground,143.54,3,3,Yes
+Unnamed OSM feature,Unnamed OSM feature,146.7,3,3,Yes
+Unnamed OSM feature,Unnamed OSM feature,138.92,3,3,Yes
+Unnamed OSM feature,sabzi mandi,163.3,3,3,Yes
+good morning general store,ground,68.05,3,3,Yes
+good morning general store,Unnamed OSM feature,71.32,3,3,Yes
+good morning general store,Unnamed OSM feature,66.71,3,3,Yes
+good morning general store,sabzi mandi,172.04,3,3,Yes
+ground,Unnamed OSM feature,3.27,3,3,Yes
+ground,Unnamed OSM feature,11.67,3,3,Yes
+ground,sabzi mandi,225.84,3,3,Yes
+Unnamed OSM feature,Unnamed OSM feature,12.66,3,3,Yes
+Unnamed OSM feature,sabzi mandi,228.66,3,3,Yes
+Unnamed OSM feature,sabzi mandi,230.2,3,3,Yes
+Unnamed OSM feature,Raj Store,107.89,-1,-1,Yes
+Unnamed OSM feature,Unnamed OSM feature,113.42,-1,-1,Yes
+Unnamed OSM feature,Standard Bakers and Fast food,257.87,4,4,Yes
+Unnamed OSM feature,Unnamed OSM feature,331.97,4,4,Yes
+Unnamed OSM feature,Sapna studio,375.08,4,4,Yes
+Unnamed OSM feature,Centrio Mall,17.07,4,4,Yes
+Capri Trade center,Bike wheel repair,487.92,1,1,Yes
+Capri Trade center,Levis,293.05,1,-1,Yes
+Capri Trade center,Standard Bakers and confections,154.93,1,1,Yes
+Vikas Mall,Smile Store,209.38,-1,-1,Yes
+Sabzi Mandi,Future Auto Wheels,466.73,1,1,Yes
+Sabzi Mandi,Rama Market,491.74,1,1,Yes
+Sabzi Mandi,Sahdev Jewellers,215.81,1,1,Yes
+Sabzi Mandi,The Chandni Chowk Collection,463.51,1,1,Yes
+Sabzi Mandi,Manchanda Sweets,177.95,1,1,Yes
+Sabzi Mandi,Trek The Himalayas Renting Store and Pickup Point,492.54,1,1,Yes
+Sabzi Mandi,VIP BRASS BAND,310.54,1,1,Yes
+Unnamed OSM feature,Unnamed OSM feature,26.39,-1,-1,Yes
+Unnamed OSM feature,Unnamed OSM feature,8.75,-1,-1,Yes
+Unnamed OSM feature,Unnamed OSM feature,17.96,-1,-1,Yes
+Unnamed OSM feature,Unnamed OSM feature,26.22,-1,-1,Yes
+Unnamed OSM feature,Unnamed OSM feature,28.85,-1,-1,Yes
+Unnamed OSM feature,Unnamed OSM feature,9.21,-1,-1,Yes
+Ellora's Melting moments,Unnamed OSM feature,77.67,1,1,Yes
+Ellora's Melting moments,Unnamed OSM feature,95.06,1,1,Yes
+Ellora's Melting moments,BakeMasters,336.55,1,1,Yes
+Ellora's Melting moments,Virendra & co,343.51,1,1,Yes
+Ellora's Melting moments,PJ Behatwala,305.16,1,1,Yes
+Ellora's Melting moments,Khanna opticians,313.68,1,1,Yes
+Ellora's Melting moments,Ellora's,155.3,1,1,Yes
+Ellora's Melting moments,Frontier Jewellers,232.64,1,1,Yes
+Ellora's Melting moments,World of Titan,232.65,1,1,Yes
+Ellora's Melting moments,Tanishq,270.54,1,1,Yes
+Ellora's Melting moments,Bata,261.36,1,1,Yes
+Ellora's Melting moments,Firstcry,325.35,1,1,Yes
+Ellora's Melting moments,Big Bazaar,391.34,1,1,Yes
+Ellora's Melting moments,A.N John Salon,276.13,1,1,Yes
+Ellora's Melting moments,"Cromā Tower , Allen Institute",488.29,1,1,Yes
+Ellora's Melting moments,Theobroma,412.56,1,1,Yes
+Unnamed OSM feature,Unnamed OSM feature,17.48,1,1,Yes
+Unnamed OSM feature,BakeMasters,414.15,1,1,Yes
+Unnamed OSM feature,Virendra & co,407.0,1,1,Yes
+Unnamed OSM feature,PJ Behatwala,373.03,1,1,Yes
+Unnamed OSM feature,Khanna opticians,380.08,1,1,Yes
+Unnamed OSM feature,Ellora's,232.35,1,1,Yes
+Unnamed OSM feature,Frontier Jewellers,307.88,1,1,Yes
+Unnamed OSM feature,World of Titan,307.77,1,1,Yes
+Unnamed OSM feature,Tanishq,347.92,1,1,Yes
+Unnamed OSM feature,Bata,338.65,1,1,Yes
+Unnamed OSM feature,Firstcry,402.72,1,1,Yes
+Unnamed OSM feature,Big Bazaar,469.01,1,1,Yes
+Unnamed OSM feature,A.N John Salon,345.65,1,1,Yes
+Unnamed OSM feature,"Cromā Tower , Allen Institute",410.78,1,1,Yes
+Unnamed OSM feature,Theobroma,489.75,1,1,Yes
+Unnamed OSM feature,BakeMasters,431.43,1,1,Yes
+Unnamed OSM feature,Virendra & co,420.84,1,1,Yes
+Unnamed OSM feature,PJ Behatwala,387.88,1,1,Yes
+Unnamed OSM feature,Khanna opticians,394.6,1,1,Yes
+Unnamed OSM feature,Ellora's,249.44,1,1,Yes
+Unnamed OSM feature,Frontier Jewellers,324.46,1,1,Yes
+Unnamed OSM feature,World of Titan,324.32,1,1,Yes
+Unnamed OSM feature,Tanishq,365.1,1,1,Yes
+Unnamed OSM feature,Bata,355.79,1,1,Yes
+Unnamed OSM feature,Firstcry,420.19,1,1,Yes
+Unnamed OSM feature,Big Bazaar,486.36,1,1,Yes
+Unnamed OSM feature,A.N John Salon,360.9,1,1,Yes
+Unnamed OSM feature,"Cromā Tower , Allen Institute",393.32,1,1,Yes
+Unnamed OSM feature,Royal Enfield showroom & workshop,190.84,1,-1,Yes
+Unnamed OSM feature,Virendra & co,480.97,1,1,Yes
+Mahindra Showroom,Decathalon,77.81,-1,-1,Yes
+Nanny's Bakery,Cross Road Mall,62.37,1,1,Yes
+Nanny's Bakery,BEHL Agencies Pvt Ltd,267.0,1,1,Yes
+Nanny's Bakery,Shubh sports,286.51,1,1,Yes
+Nanny's Bakery,Wrangler,282.5,1,1,Yes
+Nanny's Bakery,Export Surplus store,286.1,1,1,Yes
+Nanny's Bakery,Puri Opticals,495.25,1,1,Yes
+Nanny's Bakery,Anandapuri,473.69,1,1,Yes
+Nanny's Bakery,Royal Salon - Men hairdresser & barber,287.78,1,1,Yes
+Nanny's Bakery,crossroads mall K,81.09,1,1,Yes
+Nanny's Bakery,Kalra Export House,464.33,1,1,Yes
+Nanny's Bakery,"Cromā Tower , Allen Institute",351.88,1,1,Yes
+Cross Road Mall,BEHL Agencies Pvt Ltd,212.33,1,1,Yes
+Cross Road Mall,Shubh sports,232.86,1,1,Yes
+Cross Road Mall,Wrangler,229.91,1,1,Yes
+Cross Road Mall,Export Surplus store,231.83,1,1,Yes
+Cross Road Mall,Puri Opticals,438.0,1,1,Yes
+Cross Road Mall,Anandapuri,414.99,1,1,Yes
+Cross Road Mall,Royal Salon - Men hairdresser & barber,225.68,1,1,Yes
+Cross Road Mall,crossroads mall K,18.75,1,1,Yes
+Cross Road Mall,Kalra Export House,405.17,1,1,Yes
+Cross Road Mall,"Cromā Tower , Allen Institute",333.79,1,1,Yes
+Ajanta Bakery,Standard Bakery,35.68,-1,-1,Yes
+Ajanta Bakery,Standard Bakery,69.17,-1,-1,Yes
+Standard Bakery,Standard Bakery,33.5,-1,-1,Yes
+Tibetan Market,Beer and wine,148.17,-1,-1,Yes
+Tibetan Market,Hasan juice corner,110.35,-1,-1,Yes
+Firefox Bike Shop,Taneja optical co.,464.81,-1,-1,Yes
+Kaveri Departmental Store,Tibetan market,414.81,1,1,Yes
+Kaveri Departmental Store,Asian Book Depot,140.99,1,1,Yes
+Kaveri Departmental Store,National Book House,454.52,1,1,Yes
+Unnamed OSM feature,Da Garage - Workshop & Parts,336.25,-1,-1,Yes
+baby room and dispensary,tuckshop,93.79,-1,-1,Yes
+Parth Dairy,Unnamed OSM feature,280.3,0,0,Yes
+Parth Dairy,Ashiyana Confectionary and Bakery,139.12,0,0,Yes
+Parth Dairy,Unnamed OSM feature,76.89,0,0,Yes
+Parth Dairy,Amul,64.85,0,0,Yes
+Unnamed OSM feature,Ashiyana Confectionary and Bakery,220.38,0,0,Yes
+Unnamed OSM feature,Unnamed OSM feature,248.46,0,0,Yes
+Unnamed OSM feature,Amul,321.88,0,0,Yes
+Unnamed OSM feature,Radjan marbles,476.96,0,0,Yes
+Ashiyana Confectionary and Bakery,Unnamed OSM feature,63.64,0,0,Yes
+Ashiyana Confectionary and Bakery,Amul,203.85,0,0,Yes
+Unnamed OSM feature,Amul,141.69,0,0,Yes
+Ahuja Dairy,Chanchal Dairy and Sweets,25.0,0,0,Yes
+Ahuja Dairy,Unnamed OSM feature,54.25,0,0,Yes
+Ahuja Dairy,Unnamed OSM feature,98.22,0,0,Yes
+Ahuja Dairy,Rahul Dairy,288.1,0,0,Yes
+Ahuja Dairy,Radjan marbles,420.94,0,0,Yes
+Ahuja Dairy,Town Pharmacy & Opticals,494.46,0,0,Yes
+Ahuja Dairy,Ashok Departmental Store,330.15,0,0,Yes
+Chanchal Dairy and Sweets,Unnamed OSM feature,46.47,0,0,Yes
+Chanchal Dairy and Sweets,Unnamed OSM feature,85.13,0,0,Yes
+Chanchal Dairy and Sweets,Rahul Dairy,283.53,0,0,Yes
+Chanchal Dairy and Sweets,Radjan marbles,398.2,0,0,Yes
+Chanchal Dairy and Sweets,Town Pharmacy & Opticals,493.44,0,0,Yes
+Chanchal Dairy and Sweets,Ashok Departmental Store,354.69,0,0,Yes
+Unnamed OSM feature,Unnamed OSM feature,44.8,0,0,Yes
+Unnamed OSM feature,Rahul Dairy,237.2,0,0,Yes
+Unnamed OSM feature,Radjan marbles,417.39,0,0,Yes
+Unnamed OSM feature,Town Pharmacy & Opticals,447.04,0,0,Yes
+Unnamed OSM feature,Ashok Departmental Store,352.19,0,0,Yes
+Unnamed OSM feature,Rahul Dairy,203.41,0,0,Yes
+Unnamed OSM feature,Radjan marbles,408.13,0,0,Yes
+Unnamed OSM feature,Town Pharmacy & Opticals,416.95,0,0,Yes
+Unnamed OSM feature,Ashok Departmental Store,384.14,0,0,Yes
+Rahul Dairy,Town Pharmacy & Opticals,215.06,0,0,Yes
+Rahul Dairy,Ashok Departmental Store,443.59,0,0,Yes
+Royal Enfield workshop,Shama Cycle Repairing Center,112.51,-1,-1,Yes
+Fruit & veg market,Sanjay Traders,249.87,-1,-1,Yes
+Bike wheel repair,Kumar Sweet Shop,191.82,1,1,Yes
+Bike wheel repair,Dun Travels,100.59,1,1,Yes
+Bike wheel repair,Bakemasters,120.91,1,1,Yes
+Bike wheel repair,BakeMasters,338.74,1,1,Yes
+Bike wheel repair,PJ Behatwala,488.44,1,1,Yes
+Bike wheel repair,Khanna opticians,498.21,1,1,Yes
+Bike wheel repair,Frontier Jewellers,461.88,1,1,Yes
+Bike wheel repair,World of Titan,463.0,1,1,Yes
+Bike wheel repair,Tanishq,402.41,1,1,Yes
+Bike wheel repair,Bata,412.3,1,1,Yes
+Bike wheel repair,Firstcry,328.78,1,1,Yes
+Bike wheel repair,Big Bazaar,284.75,1,1,Yes
+Bike wheel repair,A.N John Salon,486.27,1,1,Yes
+Bike wheel repair,Narula Enterprises,276.04,1,1,Yes
+Bike wheel repair,Rozaana,202.91,1,1,Yes
+Bike wheel repair,National Book House,455.12,1,1,Yes
+Bike wheel repair,Theobroma,299.14,1,1,Yes
+Bike wheel repair,Adidas,163.76,1,1,Yes
+Bike wheel repair,Bawa Glass House,213.48,1,1,Yes
+Royal Enfield showroom & workshop,Shanti Pustak Bhandar,453.98,-1,-1,Yes
+A. Prakash & Co,Landour Bakehouse,17.46,-1,-1,Yes
+Yeti Outdoors,Chander Book Depot,79.97,5,5,Yes
+Yeti Outdoors,Cambridge Book Depot,78.69,5,5,Yes
+Yeti Outdoors,Wildcraft,313.5,5,5,Yes
+Yeti Outdoors,Beer & wine shop,470.7,5,5,Yes
+Yeti Outdoors,Picture Palace Bus Ticket Office,474.61,5,5,Yes
+Yeti Outdoors,Delhi Sweet House,340.64,5,5,Yes
+Chander Book Depot,Cambridge Book Depot,7.11,5,5,Yes
+Chander Book Depot,Wildcraft,233.64,5,5,Yes
+Chander Book Depot,Delhi Sweet House,418.81,5,5,Yes
+Cambridge Book Depot,Wildcraft,235.76,5,5,Yes
+Cambridge Book Depot,Delhi Sweet House,415.99,5,5,Yes
+Bus ticket booking counter,Bike Service,443.69,-1,-1,Yes
+Future Auto Wheels,Sahdev Jewellers,426.04,1,1,Yes
+Future Auto Wheels,Manchanda Sweets,376.24,1,1,Yes
+Future Auto Wheels,Trek The Himalayas Renting Store and Pickup Point,84.12,1,1,Yes
+Rama Market,Sahdev Jewellers,284.79,1,1,Yes
+Rama Market,The Chandni Chowk Collection,63.46,1,1,Yes
+Rama Market,Queen Cosmetics,86.09,1,1,Yes
+Rama Market,Narang Ethnics,88.5,1,1,Yes
+Rama Market,Manchanda Sweets,346.25,1,1,Yes
+Rama Market,Narula Enterprises,446.48,1,1,Yes
+Rama Market,National Book House,330.73,1,1,Yes
+Kumar Sweet Shop,Dun Travels,121.98,1,1,Yes
+Kumar Sweet Shop,Bakemasters,164.77,1,1,Yes
+Kumar Sweet Shop,BakeMasters,315.49,1,1,Yes
+Kumar Sweet Shop,Tibetan market,367.63,1,1,Yes
+Kumar Sweet Shop,Virendra & co,421.93,1,1,Yes
+Kumar Sweet Shop,PJ Behatwala,413.05,1,1,Yes
+Kumar Sweet Shop,Khanna opticians,417.71,1,1,Yes
+Kumar Sweet Shop,Ellora's,497.68,1,1,Yes
+Kumar Sweet Shop,Frontier Jewellers,428.9,1,1,Yes
+Kumar Sweet Shop,World of Titan,429.45,1,1,Yes
+Kumar Sweet Shop,Tanishq,381.84,1,1,Yes
+Kumar Sweet Shop,Bata,391.31,1,1,Yes
+Kumar Sweet Shop,Firstcry,334.48,1,1,Yes
+Kumar Sweet Shop,Big Bazaar,261.89,1,1,Yes
+Kumar Sweet Shop,A.N John Salon,423.38,1,1,Yes
+Kumar Sweet Shop,Narula Enterprises,157.29,1,1,Yes
+Kumar Sweet Shop,Rozaana,72.13,1,1,Yes
+Kumar Sweet Shop,National Book House,330.36,1,1,Yes
+Kumar Sweet Shop,Theobroma,241.68,1,1,Yes
+Kumar Sweet Shop,Adidas,75.08,1,1,Yes
+Kumar Sweet Shop,Bawa Glass House,99.15,1,1,Yes
+Beer and wine,Hasan juice corner,52.23,-1,-1,Yes
+Dun Travels,Bakemasters,51.14,1,1,Yes
+Dun Travels,BakeMasters,259.62,1,1,Yes
+Dun Travels,Tibetan market,468.1,1,1,Yes
+Dun Travels,Virendra & co,420.57,1,1,Yes
+Dun Travels,PJ Behatwala,397.07,1,1,Yes
+Dun Travels,Khanna opticians,405.75,1,1,Yes
+Dun Travels,Ellora's,438.51,1,1,Yes
+Dun Travels,Frontier Jewellers,382.86,1,1,Yes
+Dun Travels,World of Titan,383.81,1,1,Yes
+Dun Travels,Tanishq,326.51,1,1,Yes
+Dun Travels,Bata,336.52,1,1,Yes
+Dun Travels,Firstcry,261.25,1,1,Yes
+Dun Travels,Big Bazaar,203.07,1,1,Yes
+Dun Travels,A.N John Salon,398.17,1,1,Yes
+Dun Travels,Narula Enterprises,254.98,1,1,Yes
+Dun Travels,Rozaana,107.38,1,1,Yes
+Dun Travels,National Book House,437.07,1,1,Yes
+Dun Travels,Theobroma,207.37,1,1,Yes
+Dun Travels,Adidas,67.98,1,1,Yes
+Dun Travels,Bawa Glass House,187.7,1,1,Yes
+Bakemasters,BakeMasters,219.63,1,1,Yes
+Bakemasters,Tibetan market,488.47,1,1,Yes
+Bakemasters,Virendra & co,396.17,1,1,Yes
+Bakemasters,PJ Behatwala,367.68,1,1,Yes
+Bakemasters,Khanna opticians,377.65,1,1,Yes
+Bakemasters,Ellora's,394.3,1,1,Yes
+Bakemasters,Frontier Jewellers,343.26,1,1,Yes
+Bakemasters,World of Titan,344.32,1,1,Yes
+Bakemasters,Tanishq,284.94,1,1,Yes
+Bakemasters,Bata,294.93,1,1,Yes
+Bakemasters,Firstcry,215.48,1,1,Yes
+Bakemasters,Big Bazaar,164.55,1,1,Yes
+Bakemasters,A.N John Salon,365.4,1,1,Yes
+Bakemasters,Narula Enterprises,305.22,1,1,Yes
+Bakemasters,Rozaana,130.16,1,1,Yes
+Bakemasters,National Book House,486.75,1,1,Yes
+Bakemasters,Theobroma,178.91,1,1,Yes
+Bakemasters,Adidas,96.53,1,1,Yes
+Bakemasters,Bawa Glass House,238.12,1,1,Yes
+BakeMasters,Tibetan market,476.09,1,1,Yes
+BakeMasters,Virendra & co,209.8,1,1,Yes
+BakeMasters,PJ Behatwala,166.88,1,1,Yes
+BakeMasters,Khanna opticians,180.26,1,1,Yes
+BakeMasters,Ellora's,182.87,1,1,Yes
+BakeMasters,Frontier Jewellers,123.68,1,1,Yes
+BakeMasters,World of Titan,124.71,1,1,Yes
+BakeMasters,Tanishq,67.64,1,1,Yes
+BakeMasters,Bata,77.54,1,1,Yes
+BakeMasters,Firstcry,49.98,1,1,Yes
+BakeMasters,Big Bazaar,56.76,1,1,Yes
+BakeMasters,A.N John Salon,154.9,1,1,Yes
+BakeMasters,Narula Enterprises,472.55,1,1,Yes
+BakeMasters,Rozaana,244.4,1,1,Yes
+BakeMasters,Theobroma,80.62,1,1,Yes
+BakeMasters,Adidas,247.83,1,1,Yes
+BakeMasters,Bawa Glass House,413.03,1,1,Yes
+Beer & wine shop,Picture Palace Bus Ticket Office,173.07,5,5,Yes
+Beer & wine shop,Delhi Sweet House,172.57,5,5,Yes
+Tibetan market,Virendra & co,393.59,1,1,Yes
+Tibetan market,PJ Behatwala,429.16,1,1,Yes
+Tibetan market,Khanna opticians,420.73,1,1,Yes
+Tibetan market,Asian Book Depot,301.63,1,1,Yes
+Tibetan market,Big Bazaar,457.8,1,1,Yes
+Tibetan market,A.N John Salon,458.93,1,1,Yes
+Tibetan market,Narula Enterprises,395.28,1,1,Yes
+Tibetan market,Rozaana,361.45,1,1,Yes
+Tibetan market,National Book House,418.15,1,1,Yes
+Tibetan market,Theobroma,408.2,1,1,Yes
+Tibetan market,Adidas,400.24,1,1,Yes
+Tibetan market,Bawa Glass House,403.03,1,1,Yes
+Adarsh Medical Store,Family Store,16.7,-1,-1,Yes
+Adarsh Medical Store,Vinay general Store,266.32,-1,-1,Yes
+Family Store,Vinay general Store,280.42,-1,-1,Yes
+Atitheya Store,Soumya Boutique,490.61,2,2,Yes
+Atitheya Store,Bakery plus,428.19,2,2,Yes
+BEHL Agencies Pvt Ltd,Shubh sports,21.69,1,1,Yes
+BEHL Agencies Pvt Ltd,Wrangler,23.16,1,1,Yes
+BEHL Agencies Pvt Ltd,Export Surplus store,19.63,1,1,Yes
+BEHL Agencies Pvt Ltd,Puri Opticals,370.19,1,1,Yes
+BEHL Agencies Pvt Ltd,Anandapuri,336.23,1,1,Yes
+BEHL Agencies Pvt Ltd,Royal Salon - Men hairdresser & barber,145.54,1,1,Yes
+BEHL Agencies Pvt Ltd,crossroads mall K,196.02,1,1,Yes
+BEHL Agencies Pvt Ltd,Kalra Export House,322.84,1,1,Yes
+BEHL Agencies Pvt Ltd,"Cromā Tower , Allen Institute",239.53,1,1,Yes
+Shubh sports,Wrangler,9.02,1,1,Yes
+Shubh sports,Export Surplus store,5.11,1,1,Yes
+Shubh sports,Puri Opticals,376.78,1,1,Yes
+Shubh sports,Anandapuri,342.12,1,1,Yes
+Shubh sports,Royal Salon - Men hairdresser & barber,158.69,1,1,Yes
+Shubh sports,crossroads mall K,216.85,1,1,Yes
+Shubh sports,Kalra Export House,328.56,1,1,Yes
+Shubh sports,"Cromā Tower , Allen Institute",231.3,1,1,Yes
+Wrangler,Export Surplus store,13.62,1,1,Yes
+Wrangler,Puri Opticals,385.19,1,1,Yes
+Wrangler,Anandapuri,350.62,1,1,Yes
+Wrangler,Royal Salon - Men hairdresser & barber,165.43,1,1,Yes
+Wrangler,crossroads mall K,214.29,1,1,Yes
+Wrangler,Kalra Export House,337.09,1,1,Yes
+Wrangler,"Cromā Tower , Allen Institute",222.97,1,1,Yes
+Export Surplus store,Puri Opticals,371.76,1,1,Yes
+Export Surplus store,Anandapuri,337.13,1,1,Yes
+Export Surplus store,Royal Salon - Men hairdresser & barber,153.67,1,1,Yes
+Export Surplus store,crossroads mall K,215.61,1,1,Yes
+Export Surplus store,Kalra Export House,323.58,1,1,Yes
+Export Surplus store,"Cromā Tower , Allen Institute",236.34,1,1,Yes
+Standard Bakers and Fast food,Unnamed OSM feature,78.17,4,4,Yes
+Standard Bakers and Fast food,Surya Jewellers,266.18,4,4,Yes
+Standard Bakers and Fast food,Sapna studio,118.46,4,4,Yes
+Standard Bakers and Fast food,Centrio Mall,274.9,4,4,Yes
+Unnamed OSM feature,Surya Jewellers,191.51,4,4,Yes
+Unnamed OSM feature,Sapna studio,44.39,4,4,Yes
+Unnamed OSM feature,Centrio Mall,349.04,4,4,Yes
+Surya Jewellers,Sapna studio,148.1,4,4,Yes
+Levis,Standard Bakers and confections,212.54,-1,1,Yes
+Levis,BOOBA AND BOOBI A FAMILY SALOON,351.48,-1,-1,Yes
+Unnamed OSM feature,Vidya Art Press,293.0,2,2,Yes
+Unnamed OSM feature,Anjali Dairy,44.84,2,2,Yes
+Unnamed OSM feature,Soumya Boutique,394.82,2,2,Yes
+Unnamed OSM feature,Bakery plus,429.06,2,2,Yes
+Unnamed OSM feature,Bachat Superstore,397.72,2,2,Yes
+Unnamed OSM feature,Half B.COM,98.14,2,2,Yes
+Unnamed OSM feature,Kumar Sweet Shop,60.8,2,2,Yes
+Unnamed OSM feature,Kaveri,316.25,2,2,Yes
+Unnamed OSM feature,Reliance Digital,190.84,2,2,Yes
+Unnamed OSM feature,Zudio,63.16,2,2,Yes
+Turtle Family Store,Unnamed OSM feature,130.66,-1,-1,Yes
+Turtle Family Store,Unnamed OSM feature,35.73,-1,2,Yes
+Virendra & co,PJ Behatwala,52.26,1,1,Yes
+Virendra & co,Khanna opticians,37.53,1,1,Yes
+Virendra & co,Ellora's,222.61,1,1,Yes
+Virendra & co,Frontier Jewellers,155.2,1,1,Yes
+Virendra & co,World of Titan,153.89,1,1,Yes
+Virendra & co,Tanishq,188.49,1,1,Yes
+Virendra & co,Bata,185.66,1,1,Yes
+Virendra & co,Firstcry,253.08,1,1,Yes
+Virendra & co,Big Bazaar,245.04,1,1,Yes
+Virendra & co,A.N John Salon,82.49,1,1,Yes
+Virendra & co,Rozaana,355.08,1,1,Yes
+Virendra & co,Theobroma,217.44,1,1,Yes
+Virendra & co,Adidas,379.48,1,1,Yes
+PJ Behatwala,Khanna opticians,15.1,1,1,Yes
+PJ Behatwala,Ellora's,174.2,1,1,Yes
+PJ Behatwala,Frontier Jewellers,103.28,1,1,Yes
+PJ Behatwala,World of Titan,102.01,1,1,Yes
+PJ Behatwala,Tanishq,137.77,1,1,Yes
+PJ Behatwala,Bata,134.28,1,1,Yes
+PJ Behatwala,Firstcry,206.55,1,1,Yes
+PJ Behatwala,Big Bazaar,208.96,1,1,Yes
+PJ Behatwala,A.N John Salon,31.83,1,1,Yes
+PJ Behatwala,Rozaana,343.17,1,1,Yes
+PJ Behatwala,Theobroma,189.9,1,1,Yes
+PJ Behatwala,Adidas,362.99,1,1,Yes
+Khanna opticians,Ellora's,186.64,1,1,Yes
+Khanna opticians,Frontier Jewellers,117.68,1,1,Yes
+Khanna opticians,World of Titan,116.37,1,1,Yes
+Khanna opticians,Tanishq,152.81,1,1,Yes
+Khanna opticians,Bata,149.38,1,1,Yes
+Khanna opticians,Firstcry,220.84,1,1,Yes
+Khanna opticians,Big Bazaar,220.65,1,1,Yes
+Khanna opticians,A.N John Salon,45.16,1,1,Yes
+Khanna opticians,Rozaana,348.56,1,1,Yes
+Khanna opticians,Theobroma,199.17,1,1,Yes
+Khanna opticians,Adidas,369.7,1,1,Yes
+Ellora's,Frontier Jewellers,81.42,1,1,Yes
+Ellora's,World of Titan,81.84,1,1,Yes
+Ellora's,Tanishq,115.84,1,1,Yes
+Ellora's,Bata,106.41,1,1,Yes
+Ellora's,Firstcry,179.3,1,1,Yes
+Ellora's,Big Bazaar,238.8,1,1,Yes
+Ellora's,A.N John Salon,142.4,1,1,Yes
+Ellora's,Rozaana,426.06,1,1,Yes
+Ellora's,Theobroma,257.41,1,1,Yes
+Ellora's,Adidas,430.7,1,1,Yes
+Frontier Jewellers,World of Titan,1.58,1,1,Yes
+Frontier Jewellers,Tanishq,61.13,1,1,Yes
+Frontier Jewellers,Bata,52.09,1,1,Yes
+Frontier Jewellers,Firstcry,140.8,1,1,Yes
+Frontier Jewellers,Big Bazaar,179.82,1,1,Yes
+Frontier Jewellers,A.N John Salon,73.02,1,1,Yes
+Frontier Jewellers,Rozaana,356.78,1,1,Yes
+Frontier Jewellers,Theobroma,187.29,1,1,Yes
+Frontier Jewellers,Adidas,366.0,1,1,Yes
+World of Titan,Tanishq,62.47,1,1,Yes
+World of Titan,Bata,53.49,1,1,Yes
+World of Titan,Firstcry,142.19,1,1,Yes
+World of Titan,Big Bazaar,180.78,1,1,Yes
+World of Titan,A.N John Salon,71.65,1,1,Yes
+World of Titan,Rozaana,357.33,1,1,Yes
+World of Titan,Theobroma,187.88,1,1,Yes
+World of Titan,Adidas,366.71,1,1,Yes
+Tanishq,Bata,10.01,1,1,Yes
+Tanishq,Firstcry,79.87,1,1,Yes
+Tanishq,Big Bazaar,124.27,1,1,Yes
+Tanishq,A.N John Salon,115.01,1,1,Yes
+Tanishq,Rozaana,310.27,1,1,Yes
+Tanishq,Theobroma,142.24,1,1,Yes
+Tanishq,Adidas,315.21,1,1,Yes
+Tanishq,Bawa Glass House,479.87,1,1,Yes
+Bata,Firstcry,88.73,1,1,Yes
+Bata,Big Bazaar,134.22,1,1,Yes
+Bata,A.N John Salon,109.95,1,1,Yes
+Bata,Rozaana,319.65,1,1,Yes
+Bata,Theobroma,151.23,1,1,Yes
+Bata,Adidas,324.95,1,1,Yes
+Bata,Bawa Glass House,489.44,1,1,Yes
+Sapna studio,Centrio Mall,392.15,4,4,Yes
+Vidya Art Press,Anjali Dairy,263.31,2,2,Yes
+Vidya Art Press,Bachat Superstore,482.91,2,2,Yes
+Vidya Art Press,Half B.COM,389.83,2,2,Yes
+Vidya Art Press,Kumar Sweet Shop,242.42,2,2,Yes
+Vidya Art Press,Kaveri,23.42,2,2,Yes
+Vidya Art Press,Reliance Digital,103.15,2,2,Yes
+Vidya Art Press,Zudio,230.6,2,2,Yes
+Anjali Dairy,Soumya Boutique,439.64,2,2,Yes
+Anjali Dairy,Bakery plus,473.2,2,2,Yes
+Anjali Dairy,Bachat Superstore,429.29,2,2,Yes
+Anjali Dairy,Half B.COM,128.72,2,2,Yes
+Anjali Dairy,Kumar Sweet Shop,20.94,2,2,Yes
+Anjali Dairy,Kaveri,286.73,2,2,Yes
+Anjali Dairy,Reliance Digital,164.68,2,2,Yes
+Anjali Dairy,Zudio,38.59,2,2,Yes
+Soumya Boutique,Bakery plus,94.07,2,2,Yes
+Soumya Boutique,Bachat Superstore,328.97,2,2,Yes
+Soumya Boutique,Half B.COM,346.99,2,2,Yes
+Soumya Boutique,Kumar Sweet Shop,454.19,2,2,Yes
+Soumya Boutique,Zudio,447.65,2,2,Yes
+Bakery plus,Bachat Superstore,262.86,2,2,Yes
+Bakery plus,Half B.COM,400.38,2,2,Yes
+Bakery plus,Kumar Sweet Shop,484.61,2,2,Yes
+Bakery plus,Zudio,473.75,2,2,Yes
+Bachat Superstore,Half B.COM,431.24,2,2,Yes
+Bachat Superstore,Kumar Sweet Shop,429.27,2,2,Yes
+Bachat Superstore,Kaveri,494.13,2,2,Yes
+Bachat Superstore,Reliance Digital,422.39,2,2,Yes
+Bachat Superstore,Zudio,408.41,2,2,Yes
+Standard Bakers and confections,VIP BRASS BAND,485.05,1,1,Yes
+Asian Book Depot,National Book House,470.23,1,1,Yes
+Puri Opticals,Anandapuri,36.37,1,1,Yes
+Puri Opticals,Royal Salon - Men hairdresser & barber,235.98,1,1,Yes
+Puri Opticals,crossroads mall K,421.72,1,1,Yes
+Puri Opticals,Kalra Export House,50.01,1,1,Yes
+Puri Opticals,Natraj Publishers,131.51,1,1,Yes
+Puri Opticals,Pantaloons,216.05,1,1,Yes
+Anandapuri,Royal Salon - Men hairdresser & barber,205.62,1,1,Yes
+Anandapuri,crossroads mall K,398.12,1,1,Yes
+Anandapuri,Kalra Export House,13.76,1,1,Yes
+Anandapuri,Natraj Publishers,167.49,1,1,Yes
+Anandapuri,Pantaloons,251.0,1,1,Yes
+Royal Salon - Men hairdresser & barber,crossroads mall K,207.26,1,1,Yes
+Royal Salon - Men hairdresser & barber,Kalra Export House,193.48,1,1,Yes
+Royal Salon - Men hairdresser & barber,"Cromā Tower , Allen Institute",383.87,1,1,Yes
+Royal Salon - Men hairdresser & barber,Natraj Publishers,361.64,1,1,Yes
+Royal Salon - Men hairdresser & barber,Pantaloons,448.9,1,1,Yes
+Firstcry,Big Bazaar,76.13,1,1,Yes
+Firstcry,A.N John Salon,189.27,1,1,Yes
+Firstcry,Narula Enterprises,491.46,1,1,Yes
+Firstcry,Rozaana,266.22,1,1,Yes
+Firstcry,Theobroma,118.52,1,1,Yes
+Firstcry,Adidas,262.43,1,1,Yes
+Firstcry,Bawa Glass House,428.99,1,1,Yes
+Sahdev Jewellers,The Chandni Chowk Collection,269.32,1,1,Yes
+Sahdev Jewellers,Queen Cosmetics,331.85,1,1,Yes
+Sahdev Jewellers,Narang Ethnics,340.6,1,1,Yes
+Sahdev Jewellers,Manchanda Sweets,67.04,1,1,Yes
+Sahdev Jewellers,Trek The Himalayas Renting Store and Pickup Point,413.11,1,1,Yes
+Sahdev Jewellers,VIP BRASS BAND,433.17,1,1,Yes
+General Store,Book Store,4.58,-1,-1,Yes
+General Store,Games Store,288.46,-1,-1,Yes
+Book Store,Games Store,285.12,-1,-1,Yes
+The Chandni Chowk Collection,Queen Cosmetics,62.63,1,1,Yes
+The Chandni Chowk Collection,Narang Ethnics,71.28,1,1,Yes
+The Chandni Chowk Collection,Manchanda Sweets,334.91,1,1,Yes
+The Chandni Chowk Collection,Narula Enterprises,457.48,1,1,Yes
+The Chandni Chowk Collection,National Book House,364.15,1,1,Yes
+Queen Cosmetics,Narang Ethnics,9.95,1,1,Yes
+Queen Cosmetics,Manchanda Sweets,397.53,1,1,Yes
+Queen Cosmetics,Narula Enterprises,395.96,1,1,Yes
+Queen Cosmetics,National Book House,312.95,1,1,Yes
+Queen Cosmetics,Bawa Glass House,445.16,1,1,Yes
+Narang Ethnics,Manchanda Sweets,406.1,1,1,Yes
+Narang Ethnics,Narula Enterprises,386.64,1,1,Yes
+Narang Ethnics,National Book House,303.07,1,1,Yes
+Narang Ethnics,Bawa Glass House,436.28,1,1,Yes
+Big Bazaar,A.N John Salon,202.75,1,1,Yes
+Big Bazaar,Narula Enterprises,419.17,1,1,Yes
+Big Bazaar,Rozaana,192.03,1,1,Yes
+Big Bazaar,Theobroma,50.11,1,1,Yes
+Big Bazaar,Adidas,192.36,1,1,Yes
+Big Bazaar,Bawa Glass House,358.39,1,1,Yes
+Manchanda Sweets,Trek The Himalayas Renting Store and Pickup Point,373.85,1,1,Yes
+Manchanda Sweets,VIP BRASS BAND,438.81,1,1,Yes
+A.N John Salon,Rozaana,352.3,1,1,Yes
+A.N John Salon,Theobroma,191.34,1,1,Yes
+A.N John Salon,Adidas,369.08,1,1,Yes
+Tribes India,Natraj Publishers,455.73,1,1,Yes
+Tribes India,Westside,226.45,1,1,Yes
+Tribes India,Pantaloons,368.08,1,1,Yes
+Narula Enterprises,Rozaana,228.27,1,1,Yes
+Narula Enterprises,National Book House,182.77,1,1,Yes
+Narula Enterprises,Theobroma,397.36,1,1,Yes
+Narula Enterprises,Adidas,229.65,1,1,Yes
+Narula Enterprises,Bawa Glass House,67.35,1,1,Yes
+Taneja optical co.,Srinivas Home,158.94,-1,-1,Yes
+times square MALL,suvidha supermarket STORE,364.49,6,6,Yes
+times square MALL,smart poinT,211.54,6,6,Yes
+times square MALL,chawlas general store,393.52,6,6,Yes
+times square MALL,lovely sweet shop S,466.49,6,6,Yes
+times square MALL,RAJ GIFT SHOP,143.03,6,6,Yes
+times square MALL,LAPPU GENERAL STORE,158.61,6,6,Yes
+times square MALL,SANDEEP PROVISON STORE,311.48,6,6,Yes
+suvidha supermarket STORE,lovely sweet shop S,102.83,6,6,Yes
+suvidha supermarket STORE,RAJ GIFT SHOP,390.35,6,6,Yes
+suvidha supermarket STORE,LAPPU GENERAL STORE,254.48,6,6,Yes
+smart poinT,chawlas general store,202.26,6,6,Yes
+smart poinT,RAJ GIFT SHOP,136.76,6,6,Yes
+smart poinT,LAPPU GENERAL STORE,271.01,6,6,Yes
+smart poinT,SANDEEP PROVISON STORE,171.06,6,6,Yes
+chawlas general store,RAJ GIFT SHOP,338.58,6,6,Yes
+chawlas general store,LAPPU GENERAL STORE,473.27,6,6,Yes
+chawlas general store,SANDEEP PROVISON STORE,301.61,6,6,Yes
+lovely sweet shop S,RAJ GIFT SHOP,491.0,6,6,Yes
+lovely sweet shop S,LAPPU GENERAL STORE,355.3,6,6,Yes
+crossroads mall K,Kalra Export House,388.12,1,1,Yes
+crossroads mall K,"Cromā Tower , Allen Institute",329.11,1,1,Yes
+RAJ GIFT SHOP,LAPPU GENERAL STORE,135.87,6,6,Yes
+RAJ GIFT SHOP,SANDEEP PROVISON STORE,171.26,6,6,Yes
+NAUSHAD HAIR SALOON,SANDEEP PROVISON STORE,485.94,6,6,Yes
+NAUSHAD HAIR SALOON,ASIF HAIR SALOON,15.82,6,-1,Yes
+NAUSHAD HAIR SALOON,Shanti Pustak Bhandar,290.44,6,-1,Yes
+LAPPU GENERAL STORE,SANDEEP PROVISON STORE,274.32,6,6,Yes
+ASIF HAIR SALOON,Shanti Pustak Bhandar,284.23,-1,-1,Yes
+Rozaana,National Book House,395.91,1,1,Yes
+Rozaana,Theobroma,169.61,1,1,Yes
+Rozaana,Adidas,39.59,1,1,Yes
+Rozaana,Bawa Glass House,171.21,1,1,Yes
+Yadav Store,Town Pharmacy & Opticals,483.53,0,0,Yes
+Kalra Export House,Natraj Publishers,181.25,1,1,Yes
+Kalra Export House,Pantaloons,264.69,1,1,Yes
+Raj Store,Unnamed OSM feature,8.09,-1,-1,Yes
+Natraj Publishers,Pantaloons,87.65,1,1,Yes
+Half B.COM,Kumar Sweet Shop,149.43,2,2,Yes
+Half B.COM,Kaveri,413.19,2,2,Yes
+Half B.COM,Reliance Digital,288.45,2,2,Yes
+Half B.COM,Zudio,159.25,2,2,Yes
+Kumar Sweet Shop,Kaveri,265.84,2,2,Yes
+Kumar Sweet Shop,Reliance Digital,144.26,2,2,Yes
+Kumar Sweet Shop,Zudio,24.08,2,2,Yes
+Unnamed OSM feature,Unnamed OSM feature,12.55,-1,-1,Yes
+National Book House,Adidas,405.29,1,1,Yes
+National Book House,Bawa Glass House,250.0,1,1,Yes
+Theobroma,Adidas,179.99,1,1,Yes
+Theobroma,Bawa Glass House,340.55,1,1,Yes
+Unnamed OSM feature,Unnamed OSM feature,132.04,-1,2,Yes
+Kaveri,Reliance Digital,126.03,2,2,Yes
+Kaveri,Zudio,253.95,2,2,Yes
+Reliance Digital,Zudio,129.53,2,2,Yes
+Adidas,Bawa Glass House,166.58,1,1,Yes
+Picture Palace Bus Ticket Office,Delhi Sweet House,138.16,5,5,Yes

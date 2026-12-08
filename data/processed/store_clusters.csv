@@ -1,0 +1,218 @@
+store_name,category,amenity,latitude,longitude,final_category,cluster
+Glitz Mall,mall,,30.2882525,77.9995677,mall,-1
+Local Vegetable Market,,marketplace,30.2991095,78.0523261,marketplace,0
+Vishal Mega Mart,department_store,,30.3367404,78.0567956,department_store,1
+Unnamed OSM feature,department_store,,30.3353139,78.0530438,department_store,1
+Motorbike market,,marketplace,30.1033103,78.29584,marketplace,-1
+JHANDA MOHALLA,,marketplace,30.317864,78.0311481,marketplace,1
+Ram Leela Bazar,,marketplace,30.3192208,78.0334406,marketplace,1
+Unnamed OSM feature,mall,,30.3263024,78.0426671,mall,1
+English Book Depot,books,,30.3271541,78.0448347,books,1
+"Parsvnath Eleganza Mall,",mall,,30.342835,78.0602759,mall,1
+Unnamed OSM feature,,,30.3499604,78.0685327,Unknown,-1
+Pacific Mall,mall,,30.3663456,78.0704091,mall,2
+Unnamed OSM feature,,,30.3645191,78.069508,Unknown,2
+Tuck Shop,supermarket,,30.3351862,78.0307346,supermarket,-1
+Unnamed OSM feature,mall,,30.332822,78.0539433,mall,1
+Finchant - Self Drive Cars In Dehradun | Car Rental In Dehradun | Taxi Service In Dehradun,,,30.2631759,78.0865172,Unknown,-1
+Unnamed OSM feature,motorcycle_repair,,30.2740205,77.9984487,motorcycle_repair,-1
+Guleria general store,convenience,,30.4615719,77.7654422,convenience,3
+teen gift gallery,gift,,30.4637812,77.7709545,gift,3
+zorko,musical_instrument,,30.4659834,77.7747827,musical_instrument,3
+Unnamed OSM feature,electrical,,30.4616372,77.7655689,electrical,3
+Unnamed OSM feature,hairdresser,,30.4621309,77.7655354,hairdresser,3
+clothes store,clothes,,30.4625062,77.7682947,clothes,3
+rana general store,general,,30.4624277,77.7681263,general,3
+rana electrical,electrical,,30.462443,77.7681541,electrical,3
+Unnamed OSM feature,agrarian,,30.4619715,77.7673324,agrarian,3
+good morning general store,general,,30.4619859,77.7665057,general,3
+ground,general,,30.4617286,77.7658615,general,3
+Unnamed OSM feature,gift,,30.4617156,77.7658309,gift,3
+Unnamed OSM feature,yes,,30.4616441,77.7659337,yes,3
+sabzi mandi,,marketplace,30.4634313,77.767146,marketplace,3
+giftology,gift,,30.4672836,77.7769835,gift,-1
+Unnamed OSM feature,dairy,,30.3439377,78.0844749,dairy,-1
+Unnamed OSM feature,mall,,30.3432644,78.0480751,mall,4
+Mall of Dehradun,mall,,30.2668747,78.0821894,mall,-1
+Capri Trade center,computer,,30.3264563,78.0365953,computer,1
+Vikas Mall,mall,,30.322125,78.0027522,mall,-1
+Meedo Complex,,,30.3170964,78.0270598,Unknown,1
+Chaardukaan,convenience,,30.4610526,78.0952163,convenience,-1
+Unnamed OSM feature,yes,,30.3045048,78.0689029,yes,-1
+Sabzi Mandi,,marketplace,30.3194371,78.0342559,marketplace,1
+Unnamed OSM feature,bakery,,30.3154474,78.0495951,bakery,-1
+Unnamed OSM feature,convenience,,30.3156327,78.0497668,convenience,-1
+Unnamed OSM feature,confectionery,,30.3154104,78.0496756,confectionery,-1
+Unnamed OSM feature,convenience,,30.3153733,78.0497614,convenience,-1
+Ellora's Melting moments,bakery,,30.3299734,78.0470095,bakery,1
+Unnamed OSM feature,books,,30.3305198,78.0475137,books,1
+Unnamed OSM feature,books,,30.3306309,78.0476425,books,1
+Unnamed OSM feature,alcohol,,30.324865,78.051454,alcohol,1
+Mahindra Showroom,supermarket,,30.2887118,78.0431049,supermarket,-1
+Nanny's Bakery,bakery,,30.3322252,78.0538818,bakery,1
+Cross Road Mall,,marketplace,30.3327853,78.053847,marketplace,1
+Ajanta Bakery,bakery,,30.3391283,78.0199653,bakery,-1
+Standard Bakery,bakery,,30.3389061,78.0202335,bakery,-1
+Standard Bakery,bakery,,30.3386931,78.0204803,bakery,-1
+Tibetan Market,,marketplace,30.458852,78.0689467,marketplace,-1
+Firefox Bike Shop,motorcycle,,30.3283084,78.011719,motorcycle,-1
+Kaveri Departmental Store,convenience,,30.3196972,78.0457667,convenience,1
+Unnamed OSM feature,motorcycle,,30.3227488,78.0166775,motorcycle,-1
+baby room and dispensary,medical_supply,,30.3423392,77.8835784,medical_supply,-1
+tuckshop,yes,,30.3425228,77.8826245,yes,-1
+Parth Dairy,dairy,,30.290176,78.0599858,dairy,0
+Unnamed OSM feature,hairdresser,,30.292668,78.0595459,hairdresser,0
+Ashiyana Confectionary and Bakery,bakery,,30.2911047,78.0609567,bakery,0
+Unnamed OSM feature,hairdresser,,30.2906253,78.0605946,hairdresser,0
+Amul,dairy,,30.2897736,78.0594969,dairy,0
+Ahuja Dairy,dairy,,30.2979615,78.0528322,dairy,0
+Chanchal Dairy and Sweets,dairy,,30.297839,78.0530506,dairy,0
+Unnamed OSM feature,optician,,30.2981732,78.0533413,optician,0
+Unnamed OSM feature,stationery,,30.2982486,78.0537997,stationery,0
+Rahul Dairy,dairy,,30.2997616,78.0549905,dairy,0
+Royal Enfield workshop,motorcycle,,30.1127756,78.3029998,motorcycle,-1
+Fruit & veg market,,marketplace,30.1059922,78.2978284,marketplace,-1
+MRF,car_parts,,30.0792229,78.2598289,car_parts,-1
+Royal Enfield,motorcycle,,30.091837,78.2773026,motorcycle,-1
+Bike wheel repair,motorcycle_repair,,30.3264003,78.0416785,motorcycle_repair,1
+Royal Enfield showroom & workshop,motorcycle,,30.3257715,78.0531423,motorcycle,-1
+A. Prakash & Co,convenience,,30.4567271,78.1023649,convenience,-1
+Landour Bakehouse,bakery,,30.4568405,78.1022389,bakery,-1
+Yeti Outdoors,outdoor,,30.4557055,78.0782021,outdoor,5
+Chander Book Depot,books,,30.4561298,78.0775284,books,5
+Cambridge Book Depot,books,,30.4561717,78.0775844,books,5
+Wildcraft,outdoor,,30.4572603,78.0754737,outdoor,5
+General Store,supermarket,,30.2751828,77.9889727,supermarket,-1
+Bus ticket booking counter,ticket,,30.112603,78.2960476,ticket,-1
+Future Auto Wheels,car_parts,,30.3159512,78.0369644,car_parts,1
+Rama Market,,marketplace,30.3210916,78.0390069,marketplace,1
+Internet Café,copyshop,,30.0560486,78.2519201,copyshop,-1
+Kumar Sweet Shop,confectionery,restaurant,30.325182,78.0430935,confectionery,1
+Radjan marbles,hardware,,30.2947923,78.0552302,hardware,0
+Beer and wine,wine,,30.4592325,78.0704282,wine,-1
+Hasan juice corner,beverages,,30.4593894,78.0699146,beverages,-1
+Dun Travels,travel_agency,,30.3262271,78.0427071,travel_agency,1
+Bakemasters,bakery,,30.3266547,78.0429033,bakery,1
+BakeMasters,bakery,,30.3275159,78.0449626,bakery,1
+Sangwa Dhar,,marketplace,30.7118511,77.9647625,marketplace,-1
+Quansi,,marketplace,30.7132323,77.9582385,marketplace,-1
+Pul,,marketplace,30.7223545,77.9595529,marketplace,-1
+Beer & wine shop,alcohol,,30.4552381,78.0830827,alcohol,5
+Tibetan market,,marketplace,30.3233972,78.0463177,marketplace,1
+Adarsh Medical Store,chemist,,30.3479331,78.0672578,chemist,-1
+Family Store,convenience,,30.3477834,78.0672719,convenience,-1
+Vinay general Store,convenience,,30.3500334,78.0685917,convenience,-1
+Atitheya Store,convenience,,30.3556733,78.0728417,convenience,2
+BEHL Agencies Pvt Ltd,electrical,,30.3343369,78.0525575,electrical,1
+Shubh sports,sports,,30.3344479,78.0523717,sports,1
+Wrangler,clothes,,30.3343794,78.0523213,clothes,1
+Export Surplus store,clothes,,30.3344675,78.0524199,clothes,1
+Standard Bakers and Fast food,bakery,,30.3416507,78.050005,bakery,4
+Unnamed OSM feature,hairdresser,,30.3410122,78.0503459,hairdresser,4
+Surya Jewellers,jewelry,,30.3397972,78.0517603,jewelry,4
+Levis,clothes,,30.326771,78.0335639,clothes,-1
+Unnamed OSM feature,bakery,,30.3621758,78.0681016,bakery,2
+Turtle Family Store,gift,,30.3689797,78.0747491,gift,-1
+Jack and Jill,alcohol,,30.2815076,77.9918753,alcohol,-1
+Virendra & co,furniture,,30.3268842,78.0470224,furniture,1
+PJ Behatwala,jewelry,,30.3272445,78.0466727,jewelry,1
+Khanna opticians,optician,,30.3271585,78.0467945,optician,1
+Ellora's,bakery,,30.3287593,78.0462097,bakery,1
+Frontier Jewellers,jewelry,,30.3280328,78.0461036,jewelry,1
+World of Titan,watches,,30.3280275,78.0461189,watches,1
+Tanishq,jewelry,,30.327931,78.0454777,jewelry,1
+Bata,shoes,,30.3279813,78.0455642,shoes,1
+Sapna studio,photo_studio,,30.3407873,78.0507281,photo_studio,4
+Vidya Art Press,copyshop,,30.3644914,78.0695589,copyshop,2
+Anjali Dairy,dairy,,30.3625621,78.0679676,dairy,2
+Soumya Boutique,boutique,,30.3587479,78.0691744,boutique,2
+Bakery plus,bakery,,30.3587479,78.0701548,bakery,2
+Bachat Superstore,supermarket,,30.3606168,78.0718324,supermarket,2
+Standard Bakers and confections,bakery,,30.3256043,78.035318,bakery,1
+Asian Book Depot,stationery,,30.3207011,78.0466639,stationery,1
+Puri Opticals,optician,,30.3364409,78.0555468,optician,1
+Anandapuri,pastry,,30.3363331,78.055189,pastry,1
+Bike Service,car_repair,,30.1142122,78.2918266,car_repair,-1
+Mdda Complex,supermarket,,30.3131977,78.0630965,supermarket,-1
+Da Garage - Workshop & Parts,motorcycle,,30.321079,78.0137568,motorcycle,-1
+Royal Salon - Men hairdresser & barber,hairdresser,,30.3348121,78.0539705,hairdresser,1
+DPM,car,,30.2876682,78.0325386,car,-1
+Shaktimaan Filling Station,no,fuel,30.3057062,78.0404209,no,-1
+Unnamed OSM feature,hairdresser,,30.3293097,78.0715523,hairdresser,-1
+Purkal Stree Shakti,clothes,,30.409037,78.0633432,clothes,-1
+Firstcry,baby_goods,,30.3333379,78.0238368,baby_goods,-1
+Firstcry,baby_goods,,30.307542,78.0484408,baby_goods,-1
+Firstcry,baby_goods,,30.3278742,78.0446481,baby_goods,1
+Sahdev Jewellers,jewelry,,30.3197591,78.0364731,jewelry,1
+General Store,general,,30.3353182,78.0305415,general,-1
+Book Store,books,,30.3352854,78.0305127,books,-1
+Games Store,sports,,30.3327365,78.0308362,sports,-1
+The Chandni Chowk Collection,interior_decoration,,30.321445,78.0384877,interior_decoration,1
+Queen Cosmetics,beauty,,30.3218626,78.0389256,beauty,1
+Narang Ethnics,clothes,,30.3218873,78.0390252,clothes,1
+Big Bazaar,supermarket,,30.3272022,78.0444961,supermarket,1
+Hari Store,department_store,,30.3080206,78.059009,department_store,-1
+Manchanda Sweets,confectionery,,30.319251,78.0360972,confectionery,1
+A.N John Salon,hairdresser,,30.3275184,78.0465765,hairdresser,1
+Vishal Mart,mall,,30.3070839,78.0156842,mall,-1
+Decathalon,sports,,30.2892083,78.043676,sports,-1
+Apna Bazaar,supermarket,,30.1094502,78.283686,supermarket,-1
+Tribes India,gift,,30.3400458,78.0599382,gift,1
+Narula Enterprises,bicycle,,30.3239678,78.0422528,bicycle,1
+Smile Store,convenience,,30.3221179,78.0049336,convenience,-1
+Taneja optical co.,optician,,30.3323501,78.0104829,optician,-1
+Sony General Store,convenience,,30.2690746,78.0624339,convenience,-1
+Paro perfumes,supermarket,,30.3516279,78.0111404,supermarket,-1
+Shama Cycle Repairing Center,bicycle,,30.1137849,78.302917,bicycle,-1
+times square MALL,mall,,30.3276665,78.0664127,mall,6
+suvidha supermarket STORE,supermarket,,30.3309226,78.0659754,supermarket,6
+smart poinT,supermarket,,30.3263007,78.0648785,supermarket,6
+chawlas general store,yes,,30.3244998,78.0645821,yes,6
+lovely sweet shop S,yes,,30.331847,78.0660051,yes,6
+crossroads mall K,mall,,30.3329526,78.0538222,mall,1
+RAJ GIFT SHOP,yes,,30.3275298,78.0649309,yes,6
+NAUSHAD HAIR SALOON,hairdresser,,30.3297372,78.0593571,hairdresser,6
+LAPPU GENERAL STORE,yes,,30.3287121,78.0652886,yes,6
+SANDEEP PROVISON STORE,convenience,,30.3269648,78.0632709,convenience,6
+ASIF HAIR SALOON,hairdresser,,30.3298188,78.0592221,hairdresser,-1
+Dehradooni,yes,,30.3162543,78.0162418,yes,-1
+Rozaana,department_store,,30.3256547,78.0436081,department_store,1
+Honda,motorcycle,,30.0604546,78.2319134,motorcycle,-1
+Affinity Express Dehradun Hair & Beauty Studio,hairdresser,,30.3429867,77.9540282,hairdresser,-1
+Yadav Store,grocery,,30.3026627,78.0607771,grocery,0
+Town Pharmacy & Opticals,medical_supply,,30.3015227,78.0559166,medical_supply,0
+Centrio Mall,mall,,30.3433787,78.0479563,mall,4
+BOOBA AND BOOBI A FAMILY SALOON,hairdresser,,30.3261749,78.0299676,hairdresser,-1
+Trek The Himalayas Renting Store and Pickup Point,outdoor,,30.3162203,78.0377834,outdoor,1
+Kalra Export House,clothes,,30.3362748,78.0550625,clothes,1
+Raj Store,convenience,,30.3436089,78.0834171,convenience,-1
+Unnamed OSM feature,greengrocer,,30.3436438,78.0833431,greengrocer,-1
+"Cromā Tower , Allen Institute",electronics,,30.3332404,78.0504092,electronics,1
+Natraj Publishers,books,,30.3370097,78.0567483,books,1
+Half B.COM,tea,,30.3614927,78.0674539,tea,2
+Kumar Sweet Shop,confectionery,,30.3627223,78.0680823,confectionery,2
+Unnamed OSM feature,kiosk,,30.3317101,78.0783472,kiosk,-1
+Unnamed OSM feature,kiosk,,30.3316195,78.0782693,kiosk,-1
+National Book House,books,,30.3223269,78.0421414,books,1
+Theobroma,pastry,,30.3268126,78.0447584,pastry,1
+Ashok Departmental Store,department_store,,30.3000446,78.0503817,department_store,0
+Serendipity Nursery,garden_centre,,30.3774394,78.0847907,garden_centre,-1
+Unnamed OSM feature,jewelry,,30.3700181,78.0753865,jewelry,-1
+Unnamed OSM feature,jewelry,,30.3691572,78.0744386,jewelry,2
+Kaveri,jewelry,,30.3646624,78.0697015,jewelry,2
+Reliance Digital,supermarket,,30.3636319,78.0691545,supermarket,2
+Zudio,clothes,,30.3627077,78.0683327,clothes,2
+Westside,clothes,,30.3418171,78.0611026,clothes,1
+Pantaloons,clothes,,30.3376,78.0573536,clothes,1
+Adidas,clothes,,30.3258422,78.0432574,clothes,1
+Chacha ki Dukaan,convenience,,30.4078398,77.9689338,convenience,-1
+VIP BRASS BAND,music,,30.3218797,78.0326875,music,1
+Picture Palace Bus Ticket Office,ticket,,30.4537391,78.0825968,ticket,5
+Unnamed OSM feature,ticket,,30.3755583,78.0600979,ticket,-1
+Bawa Glass House,art,,30.3245684,78.0423439,art,1
+Shanti Pustak Bhandar,stationery,,30.328414,78.056748,stationery,-1
+Delhi Sweet House,confectionery,,30.4545271,78.0814824,confectionery,5
+Srinivas Home,car_parts,,30.3330743,78.0119107,car_parts,-1
+Himalaya Shelter,travel_agency,,30.2946914,77.9795866,travel_agency,-1
+Sanjay Traders,tea,,30.1040994,78.2992285,tea,-1
+R.J Super Mart,supermarket,,30.0585324,78.271248,supermarket,-1
